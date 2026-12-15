@@ -88,7 +88,7 @@ const Works = () => {
                                     <span className={`inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full border ${
                                         project.solo
                                             ? 'bg-background border-secondary text-muted'
-                                            : 'bg-indigo-500/10 border-indigo-500/30 text-indigo-400'
+                                            : 'bg-indigo-500/10 border-indigo-500/30 text-indigo-700 dark:text-indigo-300'
                                     }`}>
                                         {project.solo
                                             ? <><User className="w-3 h-3" />{soloBadge}</>

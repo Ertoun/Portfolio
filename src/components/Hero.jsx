@@ -1,4 +1,6 @@
 import { HashLink } from 'react-router-hash-link';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -33,8 +35,11 @@ const Hero = () => {
                     transition={{ duration: 0.6, delay: 0.4 }}
                     className="flex flex-col sm:flex-row gap-4"
                 >
-
-                    <HashLink id='hero-cta-button' smooth to="/#contact" className="px-8 py-4 border border-tertiary text-primary rounded-full font-semibold hover:bg-secondary transition-all flex items-center justify-center">
+                    <Link id='hero-work-button' to="/case-studies" className="group px-8 py-4 bg-primary text-background rounded-full font-semibold hover:opacity-90 transition-all flex items-center justify-center gap-2">
+                        {t.hero.ctaWork}
+                        <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                    </Link>
+                    <HashLink id='hero-cta-button' smooth to="/#contact" className="px-8 py-4 border border-primary/20 text-primary rounded-full font-semibold hover:bg-secondary transition-all flex items-center justify-center">
                         {t.hero.cta}
                     </HashLink>
                 </motion.div>

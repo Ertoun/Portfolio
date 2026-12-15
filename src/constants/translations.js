@@ -14,8 +14,9 @@ export const translations = {
       titleHighlight2: "connect",
       titlePlain3: ".",
       description:
-        "Hello, I'm a UX Designer based in Paris. I specialize in crafting intuitive user interfaces and delightful digital products.",
+        "Hello, I'm Ertan, a UX Designer based in Paris. I specialize in crafting intuitive user interfaces and delightful digital products.",
       cta: "Get in touch",
+      ctaWork: "See my case studies",
     },
     impact: {
       title: "Designed for Impact",
@@ -320,6 +321,7 @@ export const translations = {
       description:
         "Bonjour, je suis Ertan, UX Designer basé à Paris. Je me spécialise dans la création d'interfaces utilisateur intuitives et de produits numériques agréables.",
       cta: "Contactez-moi",
+      ctaWork: "Voir mes études de cas",
     },
     impact: {
       title: "Conçu pour l'impact",
