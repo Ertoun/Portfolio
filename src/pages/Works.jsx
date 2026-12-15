@@ -19,7 +19,8 @@ const itemVariants = {
 
 const Works = () => {
     const { t, language } = useLanguage();
-    const { title, subtitle, vibeBadge, soloBadge, collabBadge, githubLabel, projects } = t.works;
+    const { title, subtitle, vibeBadge, soloBadge, collabBadge, githubLabel } = t.works;
+    const projects = t.works.projects.filter((project) => !project.hidden);
 
     return (
         <main className="min-h-screen bg-background text-primary">
@@ -52,8 +53,8 @@ const Works = () => {
                             <p className="font-semibold text-primary mb-1">{vibeBadge}</p>
                             <p className="text-sm text-muted leading-relaxed">
                                 {language === 'fr'
-                                    ? "Ces projets ont été réalisés avec Antigravity (IA). En tant qu'UX Designer & Manager, je supervise chaque décision de design et contrôle la base de code — l'IA m'aide à aller plus vite, pas à décider à ma place."
-                                    : "These projects were built using Antigravity (AI). As a UX Designer & Manager, I own every design decision and oversee the codebase — AI accelerates my workflow, it doesn't replace my judgement."
+                                    ? "Ces projets ont été réalisés avec des outils d'IA (Antigravity, Claude Code). En tant qu'UX Designer & Manager, je supervise chaque décision de design et contrôle la base de code — l'IA m'aide à aller plus vite, pas à décider à ma place."
+                                    : "These projects were built with AI tools (Antigravity, Claude Code). As a UX Designer & Manager, I own every design decision and oversee the codebase — AI accelerates my workflow, it doesn't replace my judgement."
                                 }
                             </p>
                         </div>
