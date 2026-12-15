@@ -30,9 +30,9 @@ const Header = () => {
     return (
         <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-secondary">
             <div className="container mx-auto px-4 md:px-8 h-20 flex items-center justify-between">
-                <Link to="/" className="flex flex-col leading-none text-primary" aria-label="Ertan Özaydin — UX Designer">
+                <Link to="/" className="flex flex-col leading-none text-primary" aria-label="Ertan Özaydin — Senior UX/UI Designer">
                     <span className="text-xl font-bold tracking-tighter">Ertan Özaydin<span className="text-accent">.</span></span>
-                    <span className="text-xs font-medium text-muted tracking-wide mt-1">UX Designer · Paris</span>
+                    <span className="text-xs font-medium text-muted tracking-wide mt-1">Senior UX/UI Designer</span>
                 </Link>
 
                 {/* Desktop Nav */}
