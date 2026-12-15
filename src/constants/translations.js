@@ -15,7 +15,7 @@ export const translations = {
       titlePlain3: ".",
       description:
         "Hi, I'm Ertan, a senior UX/UI designer and former UX Manager. For 5+ years I've turned complex B2B platforms into clear interfaces, from user research to design systems the developers actually use.",
-      proof: ["5+ years in UX", "Ex-UX Manager · Wezen", "+4 NPS · +35% responses", "Design systems", "Figma + front-end", "FR · EN · TR"],
+      proof: ["5+ years in UX", "Ex-UX Manager · Wezen", "+4 NPS · +35% responses", "Design systems", "Figma + front-end", "FR · EN · TR", "Paris · open to relocation"],
       cta: "Get in touch",
       ctaWork: "See my case studies",
     },
@@ -428,7 +428,7 @@ export const translations = {
     contact: {
       title: "Ready to make an impact?",
       description:
-        "From strategic design leadership to crafting intuitive user journeys, I'm here to help you solve complex problems. Currently available for freelance and full-time roles.",
+        "From strategic design leadership to crafting intuitive user journeys, I'm here to help you solve complex problems. Based in Paris and open to relocation in France or Europe, for full-time roles and freelance missions.",
       button: "Say Hello",
       email: "ertan.ozaydin@gmail.com",
       copy: "Copy Email",
@@ -454,7 +454,7 @@ export const translations = {
       titlePlain3: ".",
       description:
         "Bonjour, je suis Ertan, designer UX/UI senior et ancien UX Manager. Depuis plus de 5 ans, je transforme des plateformes B2B complexes en interfaces claires, de la recherche utilisateur au design system réellement adopté par les développeurs.",
-      proof: ["5+ ans en UX", "Ex-UX Manager · Wezen", "+4 NPS · +35% de réponses", "Design systems", "Figma + front-end", "FR · EN · TR"],
+      proof: ["5+ ans en UX", "Ex-UX Manager · Wezen", "+4 NPS · +35% de réponses", "Design systems", "Figma + front-end", "FR · EN · TR", "Paris · ouvert à la mobilité"],
       cta: "Contactez-moi",
       ctaWork: "Voir mes études de cas",
     },
@@ -867,7 +867,7 @@ export const translations = {
     contact: {
       title: "Prêt à avoir un impact ?",
       description:
-        "Du leadership design stratégique à la conception de parcours utilisateurs intuitifs, je suis là pour vous aider à résoudre des problèmes complexes. Actuellement disponible pour du freelance et en CDI.",
+        "Du leadership design stratégique à la conception de parcours utilisateurs intuitifs, je suis là pour vous aider à résoudre des problèmes complexes. Basé à Paris et ouvert à la mobilité en France ou en Europe, en CDI comme en freelance.",
       button: "Dites bonjour",
       email: "ertan.ozaydin@gmail.com",
       copy: "Copier l'email",
