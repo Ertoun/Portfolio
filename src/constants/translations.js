@@ -295,7 +295,7 @@ export const translations = {
       copied: "Copied!",
     },
     footer: {
-      rights: "Design Portfolio. All rights reserved.",
+      rights: "All rights reserved.",
     },
   },
   fr: {
@@ -593,7 +593,7 @@ export const translations = {
       copied: "Copié !",
     },
     footer: {
-      rights: "Design Portfolio. Tous droits réservés.",
+      rights: "Tous droits réservés.",
     },
   },
 };
