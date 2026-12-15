@@ -1,20 +1,13 @@
-import React, { useEffect } from 'react';
-import { useParams, useNavigate, Link } from 'react-router-dom';
+import React from 'react';
+import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowLeft, ArrowRight, Calendar, User, Tag } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import { HashLink } from 'react-router-hash-link';
 import ContactCTA from '../components/ContactCTA';
 
 const CaseStudyDetail = () => {
     const { id } = useParams();
-    const navigate = useNavigate();
     const { t } = useLanguage();
-
-    // Scroll to top on mount or id change
-    useEffect(() => {
-        window.scrollTo(0, 0);
-    }, [id]);
 
     const caseStudy = t.caseStudies.items[id];
 
