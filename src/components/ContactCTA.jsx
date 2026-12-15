@@ -10,10 +10,20 @@ const ContactCTA = ({ id, className = "" }) => {
     // Fallback email if not in translations
     const email = t.contact?.email || 'hello@example.com';
 
-    const handleCopy = (e) => {
+    const handleCopy = async (e) => {
         e.preventDefault();
         e.stopPropagation();
-        navigator.clipboard.writeText(email);
+        try {
+            await navigator.clipboard.writeText(email);
+        } catch {
+            // Clipboard API unavailable (older browser / insecure context): fall back to a hidden textarea
+            const ta = document.createElement('textarea');
+            ta.value = email;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            ta.remove();
+        }
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
     };
@@ -41,7 +51,9 @@ const ContactCTA = ({ id, className = "" }) => {
                         onClick={handleCopy}
                         className="inline-flex items-center gap-2 px-6 py-3.5 bg-secondary/30 hover:bg-secondary/50 border border-secondary text-sm font-semibold rounded-full transition-all group relative overflow-hidden active:scale-95"
                         title={t.contact.copy}
+                        aria-label={`${t.contact.copy}: ${email}`}
                     >
+                        <span className="sr-only" aria-live="polite">{copied ? t.contact.copied : ''}</span>
                         <AnimatePresence mode="wait">
                             {copied ? (
                                 <motion.div
