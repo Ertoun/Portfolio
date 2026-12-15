@@ -3,6 +3,7 @@ import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { ArrowRight, Layers, Users, TrendingUp, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
+import { caseStudyMedia } from '../constants/caseStudyMedia';
 
 const icons = {
     results: TrendingUp,
@@ -151,14 +152,14 @@ const ImpactSection = () => {
                     >
                         <AnimatePresence mode="wait">
                             <motion.img
-                                key={activeTab.image}
-                                src={activeTab.image}
+                                key={activeTab.id}
+                                src={caseStudyMedia[activeTab.id]?.cover}
                                 alt=""
                                 initial={{ opacity: 0, scale: 1.05 }}
                                 animate={{ opacity: 1, scale: 1 }}
                                 exit={{ opacity: 0 }}
                                 transition={{ duration: 0.35 }}
-                                className="absolute inset-0 w-full h-full object-cover transition-transform duration-[850ms] group-hover:scale-105"
+                                className="absolute inset-0 w-full h-full object-cover object-top bg-white transition-transform duration-[850ms] group-hover:scale-105"
                             />
                         </AnimatePresence>
                         

@@ -4,9 +4,10 @@ import { useLanguage } from '../context/LanguageContext';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Layout, Users, Globe, BarChart } from 'lucide-react';
 import ContactCTA from '../components/ContactCTA';
+import { caseStudyMedia, approachVisual } from '../constants/caseStudyMedia';
 
 const CaseStudies = () => {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
 
     const containerVariants = {
         hidden: { opacity: 0 },
@@ -86,13 +87,27 @@ const CaseStudies = () => {
                 </div>
             </section>
 
+            {/* A real research artifact */}
+            <section className="container mx-auto px-4 md:px-8 pt-24">
+                <figure className="max-w-5xl">
+                    <h2 className="text-3xl font-bold mb-6">{t.caseStudies.approachVisualTitle}</h2>
+                    <img
+                        src={approachVisual.src}
+                        alt={approachVisual.caption[language]}
+                        loading="lazy"
+                        className="w-full rounded-2xl border border-secondary bg-white shadow-sm"
+                    />
+                    <figcaption className="mt-3 text-sm text-muted">{approachVisual.caption[language]}</figcaption>
+                </figure>
+            </section>
+
             {/* Case Studies Grid */}
             <section className="container mx-auto px-4 md:px-8 py-24">
                 <motion.div
                      initial={{ opacity: 0 }}
                      whileInView={{ opacity: 1 }}
                      viewport={{ once: true }}
-                     className="grid grid-cols-1 md:grid-cols-2 gap-8"
+                     className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
                 >
                     {Object.values(t.caseStudies.items).map((project) => (
                         <Link 
@@ -100,13 +115,21 @@ const CaseStudies = () => {
                             key={project.id}
                             className="group relative bg-secondary/10 rounded-3xl overflow-hidden border border-secondary hover:border-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-300"
                         >
-                            <div className="aspect-[4/3] overflow-hidden">
-                                <img 
-                                    src={project.heroImage} 
-                                    alt="" 
-                                    loading="lazy"
-                                    className="bg-secondary w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                />
+                            <div className="aspect-[4/3] overflow-hidden border-b border-secondary">
+                                {caseStudyMedia[project.id]?.cover ? (
+                                    <img
+                                        src={caseStudyMedia[project.id].cover}
+                                        alt=""
+                                        loading="lazy"
+                                        className="bg-white w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                                    />
+                                ) : (
+                                    // Confidential client work: no screenshots, show the headline KPI instead
+                                    <div className="w-full h-full flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-accent/15 via-secondary to-indigo-500/15 p-8 text-center">
+                                        <span className="text-5xl md:text-6xl font-bold tracking-tight text-accent">{project.result.stats[0].value}</span>
+                                        <span className="text-sm font-semibold text-muted">{project.result.stats[0].label}</span>
+                                    </div>
+                                )}
                             </div>
                             <div className="p-8">
                                 <div className="flex flex-wrap gap-2 mb-4">
@@ -119,10 +142,9 @@ const CaseStudies = () => {
                                 <h3 className="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">
                                     {project.title}
                                 </h3>
-                                <div className="flex items-center text-sm text-muted font-medium mb-4">
+                                <div className="flex flex-col gap-0.5 text-sm text-muted font-medium mb-4">
                                     <span>{project.role}</span>
-                                    <span className="mx-2">•</span>
-                                    <span>{project.duration}</span>
+                                    <span className="text-muted/80">{project.duration}</span>
                                 </div>
                                 <div className="flex items-center gap-2 text-sm font-semibold text-accent">
                                     {t.caseStudies.readStory} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
