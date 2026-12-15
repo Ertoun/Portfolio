@@ -23,11 +23,22 @@
 }
 
 @layer base {
-  * {
-    @apply transition-colors duration-800;
+  /* Smooth color fade only while the theme is switching, so hovers stay snappy */
+  .theme-transition,
+  .theme-transition * {
+    transition: background-color 400ms ease, color 400ms ease, border-color 400ms ease !important;
   }
+
   
   body {
     @apply bg-background text-primary;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

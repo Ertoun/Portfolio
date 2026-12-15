@@ -23,6 +23,9 @@ export const ThemeProvider = ({ children }) => {
   }, [theme]);
 
   const toggleTheme = () => {
+    const root = window.document.documentElement;
+    root.classList.add('theme-transition');
+    window.setTimeout(() => root.classList.remove('theme-transition'), 450);
     setTheme((prevTheme) => (prevTheme === 'light' ? 'dark' : 'light'));
   };
 
