@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { useLanguage } from '../context/LanguageContext';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Layout, Users, Globe, BarChart } from 'lucide-react';
-import { HashLink } from 'react-router-hash-link';
 import ContactCTA from '../components/ContactCTA';
 
 const CaseStudies = () => {
@@ -95,17 +94,18 @@ const CaseStudies = () => {
                      viewport={{ once: true }}
                      className="grid grid-cols-1 md:grid-cols-2 gap-8"
                 >
-                    {Object.values(t.caseStudies.items).map((project, index) => (
+                    {Object.values(t.caseStudies.items).map((project) => (
                         <Link 
                             to={`/case-studies/${project.id}`} 
                             key={project.id}
-                            className="group relative bg-secondary/10 rounded-3xl overflow-hidden border border-secondary hover:border-accent/50 transition-all duration-300"
+                            className="group relative bg-secondary/10 rounded-3xl overflow-hidden border border-secondary hover:border-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-all duration-300"
                         >
                             <div className="aspect-[4/3] overflow-hidden">
                                 <img 
                                     src={project.heroImage} 
-                                    alt={project.title} 
-                                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                    alt="" 
+                                    loading="lazy"
+                                    className="bg-secondary w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 />
                             </div>
                             <div className="p-8">
@@ -124,8 +124,8 @@ const CaseStudies = () => {
                                     <span className="mx-2">•</span>
                                     <span>{project.duration}</span>
                                 </div>
-                                <div className="flex items-center gap-2 text-sm font-semibold text-accent opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
-                                    Read Case Study <ArrowRight className="w-4 h-4" />
+                                <div className="flex items-center gap-2 text-sm font-semibold text-accent">
+                                    {t.caseStudies.readStory} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                                 </div>
                             </div>
                         </Link>
