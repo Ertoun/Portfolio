@@ -387,7 +387,18 @@ export const translations = {
       githubLabel: "View on GitHub",
       projects: [
         {
+          id: "garagemk",
+          title: "Garage MK",
+          tags: ["React", "Vite", "Cloudflare Workers", "D1", "Hono", "Stripe"],
+          solo: true,
+          githubUrl: null,
+          liveUrl: "https://mongaragemk.com/",
+          description:
+            "The live website of a tyre and car-servicing garage near Montargis. Customers build a basket (tyres, fitting priced by rim size, services), pick a slot that is really free, and pay online in full or with a 40% deposit through Stripe. Behind it is a full workshop back office: orders and rescheduling, tyre stock with margins, competitor price watch, statistics, opening hours and closures. Designed and built end to end, from the booking UX to the Cloudflare Workers API and database.",
+        },
+        {
           id: "okuyanokusun",
+          hidden: true, // temporarily hidden while the site is being fixed
           title: "Okuyanokusun",
           tags: ["Next.js", "TypeScript", "MongoDB", "Node.js"],
           solo: false,
@@ -826,7 +837,18 @@ export const translations = {
       githubLabel: "Voir sur GitHub",
       projects: [
         {
+          id: "garagemk",
+          title: "Garage MK",
+          tags: ["React", "Vite", "Cloudflare Workers", "D1", "Hono", "Stripe"],
+          solo: true,
+          githubUrl: null,
+          liveUrl: "https://mongaragemk.com/",
+          description:
+            "Le site en production d'un garage de pneumatiques et d'entretien près de Montargis. Le client compose son panier (pneus, montage selon le diamètre, prestations), choisit un créneau réellement disponible, puis paie en ligne en totalité ou avec un acompte de 40 % via Stripe. Derrière, un back-office complet pour l'atelier : commandes et reprogrammation, stock de pneus avec marges, veille des prix concurrents, statistiques, horaires et fermetures. Conçu et développé de bout en bout, de l'UX de réservation à l'API Cloudflare Workers et à la base de données.",
+        },
+        {
           id: "okuyanokusun",
+          hidden: true, // temporarily hidden while the site is being fixed
           title: "Okuyanokusun",
           tags: ["Next.js", "TypeScript", "MongoDB", "Node.js"],
           solo: false,
