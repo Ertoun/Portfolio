@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Trophy, Users, TrendingUp, Zap } from 'lucide-react';
+import { ArrowRight, Layers, Users, TrendingUp, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 
 const icons = {
     results: TrendingUp,
-    leadership: Users,
-    scale: Trophy,
+    leadership: Layers,
+    scale: Users,
     product: Zap
 };
 

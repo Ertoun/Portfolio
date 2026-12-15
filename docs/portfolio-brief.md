@@ -23,7 +23,7 @@ Senior UX / Product Designer or UX Lead roles (full-time CDI or freelance), in P
 ## My honest take
 The build quality is good. It's clean, responsive, has dark mode, is bilingual and deploys itself, and it already proves the "designer who ships" claim. What holds it back is **credibility and specificity**, not polish:
 
-1. **Some case-study numbers can't be backed up by the CV** (and they contradict each other: "1 year" in EN vs "2.5 ans" in FR). A recruiter who cross-checks will lose trust in *all* the numbers, including the real ones (+4 NPS, +35%).
+1. ~~**Some case-study numbers can't be backed up by the CV**~~ (fixed: case studies now use only CV facts) (and they contradict each other: "1 year" in EN vs "2.5 ans" in FR). A recruiter who cross-checks will lose trust in *all* the numbers, including the real ones (+4 NPS, +35%).
 2. **There is no real work on screen.** For a UX designer, the process artifacts (interview synthesis, flows, before/after screens, the design system) *are* the portfolio. They currently live only in the 9 MB PDF.
 3. **The positioning is generic.** "Swiss Army knife," "designer who codes," "data-driven UX manager" and "six languages" are distinctive, and none of them are on the homepage.
 
@@ -42,7 +42,8 @@ The build quality is good. It's clean, responsive, has dark mode, is bilingual a
 | 8 | 800 ms color transition on *every* element made hovers and focus states feel slow | Fixed (fade only during theme switch, reduced-motion respected) |
 | 9 | Hero: EN intro missing his name; only CTA was a faint outline (`border-tertiary` undefined); no path to the work | Fixed (primary "See my case studies" CTA) |
 | 10 | Copy-email failed silently without the Clipboard API; no meta description or share preview | Fixed |
-| 11 | Case-study numbers and durations not backed by the CV (FR/EN mismatch too) | **Needs Ertan's input:** content |
+| 11 | Case-study numbers and durations not backed by the CV (FR/EN mismatch too) | Fixed: rewritten from the CV and PDF portfolio only (Wezen NPS emails, Wezen design system, Proprioo sales tool, BTPBuddy). Homepage Impact tabs match |
 | 12 | Stock photos instead of real work; external dependency on Unsplash | **Needs real screenshots** |
 | 13 | Two accent systems (blue UI vs purple/pink hero gradient) | Design decision, open |
+| 15 | Case-study detail on mobile showed the result stats twice (cramped 3-column copy + full grid) | Fixed |
 | 14 | Works page: "Built with AI" banner + the same badge on every card is redundant; cards have no visuals | Open (minor) |

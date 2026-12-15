@@ -21,68 +21,97 @@ export const translations = {
     impact: {
       title: "Designed for Impact",
       subtitle:
-        "Delivering measurable results through user-centric design leadership.",
+        "Real projects, real numbers: from user research to the design system and the code.",
       tagsLabel: "Methods used",
       tabs: [
         {
-          id: "results",
-          label: "Business Results",
-          title: "Driving verifiable growth",
-          description:
-            "Design isn't just about aesthetics; it's about business outcomes. Through data-informed redesigns and optimization, I've consistently delivered measurable improvements in key metrics.",
-          stat: { value: "40%", label: "Conversion Rate Uplift" },
-          stat2: { value: "15%", label: "Retention Increase" },
-          tags: ["A/B Testing", "Heap Analytics", "User Maps"],
-          imageCaption:
-            "See how we optimized the checkout flow to boost revenue.",
-          image:
-            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000",
-          link: "/case-studies/results",
+          "id": "results",
+          "label": "Business Results",
+          "title": "Design that moves a metric",
+          "description": "At Wezen (Datawords) I led a strategic redesign of the NPS emails. Fewer ignored surveys, more customer voice, and a measurable lift in satisfaction.",
+          "stat": {
+            "value": "+35%",
+            "label": "NPS email response rate"
+          },
+          "stat2": {
+            "value": "+4 pts",
+            "label": "Net Promoter Score"
+          },
+          "tags": [
+            "User research",
+            "A/B testing",
+            "Email redesign"
+          ],
+          "imageCaption": "How redesigning a single email lifted NPS by 4 points.",
+          "link": "/case-studies/results",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000"
         },
         {
-          id: "leadership",
-          label: "Team Leadership",
-          title: "Building high-performing teams",
-          description:
-            "I believe in empowering designers to do their best work. Promoting a culture of feedback, continuous learning, and cross-functional collaboration is at the core of my management style.",
-          stat: { value: "5x", label: "Team Growth" },
-          stat2: { value: "90%", label: "Employee Satisfaction" },
-          tags: ["Career Ladders", "Mentorship", "Hiring"],
-          imageCaption: "Learn about my approach to scaling design culture.",
-          image:
-            "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000",
-          link: "/case-studies/leadership",
+          "id": "leadership",
+          "label": "Design System",
+          "title": "One system for design and code",
+          "description": "As UX Manager I built the product's design universe from scratch in Figma and kept it in sync with a front-end sandbox shared with the developers.",
+          "stat": {
+            "value": "0 → 1",
+            "label": "Design system built from scratch"
+          },
+          "stat2": {
+            "value": "Figma ↔ Code",
+            "label": "Synced with a front-end sandbox"
+          },
+          "tags": [
+            "Design systems",
+            "UX evangelism",
+            "JIRA"
+          ],
+          "imageCaption": "Becoming the guardian of UX inside a product team.",
+          "link": "/case-studies/leadership",
+          "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
         },
         {
-          id: "scale",
-          label: "Global Scale",
-          title: "Designing for millions",
-          description:
-            "Creating experiences that resonate across cultures and demographics. My work has been deployed to millions of users worldwide, requiring robust and accessible design systems.",
-          stat: { value: "2M+", label: "Active Users" },
-          stat2: { value: "12", label: "Supported Languages" },
-          tags: ["Design Systems", "i18n", "Accessibility"],
-          imageCaption:
-            "Discover how we localized the product for 12 new markets.",
-          image:
-            "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000",
-          link: "/case-studies/scale",
+          "id": "scale",
+          "label": "End-to-end UX",
+          "title": "From interviews to front-end",
+          "description": "At Proprioo I redesigned the internal sales tool used by real-estate agents in client meetings, from field research all the way to the front-end skeleton.",
+          "stat": {
+            "value": "1 year",
+            "label": "Research → design → front-end"
+          },
+          "stat2": {
+            "value": "4 months",
+            "label": "Of interviews and user research"
+          },
+          "tags": [
+            "Interviews",
+            "Usability testing",
+            "Prototyping"
+          ],
+          "imageCaption": "Redesigning a 100+ field sales tool for agents on tablet and web.",
+          "link": "/case-studies/scale",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"
         },
         {
-          id: "product",
-          label: "Product Strategy",
-          title: "From zero to one",
-          description:
-            "Guiding products from initial concept to market launch. I partner closely with stakeholders to align design strategy with business goals and user needs.",
-          stat: { value: "15+", label: "Products Launched" },
-          stat2: { value: "-6mo", label: "Time-to-Market" },
-          tags: ["Agile/Scrum", "Roadmapping", "Workshops"],
-          imageCaption:
-            "Read the story behind our latest enterprise product launch.",
-          image:
-            "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000",
-          link: "/case-studies/product",
-        },
+          "id": "product",
+          "label": "Zero to One",
+          "title": "From blank page to prototype",
+          "description": "BTPBuddy: a document archiving and tracking product for construction companies, designed from scratch through to a UI kit and the first front-end code.",
+          "stat": {
+            "value": "0 → 1",
+            "label": "Concept to prototype"
+          },
+          "stat2": {
+            "value": "UI kit",
+            "label": "Built to grow into a design system"
+          },
+          "tags": [
+            "Wireframing",
+            "UI kit",
+            "Front-end"
+          ],
+          "imageCaption": "Designing a calmer way for builders to handle paperwork.",
+          "link": "/case-studies/product",
+          "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000"
+        }
       ],
       sectionCta: "Explore all case studies",
       cta: "Read full story",
@@ -125,122 +154,158 @@ export const translations = {
       durationLabel: "Duration",
       tagsLabel: "Tags",
       items: {
-        results: {
-          id: "results",
-          title: "Driving Business Growth",
-          role: "Lead Product Designer",
-          duration: "8 months",
-          tags: ["E-commerce", "Optimization", "Data Analysis"],
-          heroImage:
-            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000",
-          challenge: {
-            title: "The Challenge",
-            content:
-              "The existing checkout flow had a high drop-off rate of 65% at the payment step. Users found the process confusing and lacked trust in the security of the platform. We needed to identify the friction points and redesign the flow to improve conversion without implementing a completely new backend system.",
+        "results": {
+          "id": "results",
+          "title": "Redesigning NPS Emails",
+          "role": "UX Manager · Wezen (Datawords)",
+          "duration": "2021 – 2024",
+          "tags": [
+            "Customer feedback",
+            "Email UX",
+            "Data"
+          ],
+          "challenge": {
+            "title": "The Challenge",
+            "content": "Wezen relied on NPS surveys sent by email to hear from its customers, but too few people answered them. With a low response rate the score was hard to trust and the voice of the customer stayed quiet in product decisions."
           },
-          solution: {
-            title: "The Solution",
-            content:
-              "We conducted extensive usability testing and heatmap analysis to pinpoint exactly where users were getting stuck. Based on these insights, I simplified the form fields, introduced a progress indicator, and added reassuring security badges. We also implemented a guest checkout option to reduce friction for new users.",
+          "solution": {
+            "title": "The Solution",
+            "content": "As UX Manager, owning research, end-to-end design and A/B testing, I led a strategic redesign of the NPS emails and treated them as a product touchpoint rather than an afterthought. Results were tracked and shared with stakeholders through keynotes to keep everyone aligned."
           },
-          result: {
-            title: "The Result",
-            content:
-              "The redesigned checkout flow resulted in a 40% uplift in conversion rate within the first three months. Customer support tickets related to payment issues dropped by 25%. The project also established a new design pattern for forms that was adopted across the entire platform.",
-            stats: [
-              { value: "40%", label: "Conversion Uplift" },
-              { value: "-25%", label: "Support Tickets" },
-              { value: "$1.2M", label: "Est. Annual Revenue" },
-            ],
+          "result": {
+            "title": "The Result",
+            "content": "The response rate to the NPS emails rose by 35% and the Net Promoter Score itself gained 4 points. With more answers, the team had a stronger and more reliable feedback loop to prioritise UX work.",
+            "stats": [
+              {
+                "value": "+35%",
+                "label": "Response rate"
+              },
+              {
+                "value": "+4 pts",
+                "label": "NPS"
+              },
+              {
+                "value": "A/B",
+                "label": "Test-driven"
+              }
+            ]
           },
+          "heroImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000"
         },
-        leadership: {
-          id: "leadership",
-          title: "Scaling Design Culture",
-          role: "UX Design Manager",
-          duration: "2 years",
-          tags: ["Evangelism", "UX Data", "Cross-functional"],
-          heroImage:
-            "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000",
-          challenge: {
-            title: "The Challenge",
-            content:
-              "During a rapid growth phase, the main challenge was to prevent design from becoming a bottleneck. I needed to instill a shared user-centric culture across all departments (Engineering, Marketing, and Sales) to ensure product consistency.",
+        "leadership": {
+          "id": "leadership",
+          "title": "Design System & UX Evangelism",
+          "role": "UX Manager · Wezen (Datawords)",
+          "duration": "2021 – 2024",
+          "tags": [
+            "Design System",
+            "Figma",
+            "Design Ops"
+          ],
+          "challenge": {
+            "title": "The Challenge",
+            "content": "The product (a translation-management platform with workflows, memories, term bases and roles) had grown without a shared design language. UX issues were piling up, interfaces felt dated, and the conversation with users had been neglected."
           },
-          solution: {
-            title: "The Solution",
-            content:
-              "I established 'UX Days' to align all teams with UX best practices and implemented 1-to-1 Design Reviews with developers. Additionally, I created tailored workflows for the Marketing team and pioneered UX data storytelling by building PowerBI dashboards.",
+          "solution": {
+            "title": "The Solution",
+            "content": "I ran a large inventory of the application to map every UX problem and shortcoming, then produced the whole design universe from scratch in Figma. I started a design system and implemented it continuously, in parallel with a front-end UI sandbox built with the development team. To keep UX visible I set up a day dedicated to UX tickets, and I renewed direct discussions with users."
           },
-          result: {
-            title: "The Result",
-            content:
-              "UX became a core strategic pillar. By presenting UX metrics during All-hands meetings to the entire company, I ensured high visibility for user needs, leading to better-informed business decisions and stronger cross-team synergy.",
-            stats: [
-              { value: "100%", label: "Teams Aligned" },
-              { value: "1-to-1", label: "Dev/Design Sync" },
-              { value: "Data", label: "PowerBI Driven" },
-            ],
+          "result": {
+            "title": "The Result",
+            "content": "The software interfaces were modernised on a single, maintained design system, which improved product consistency and technical velocity. The team became more aware of user issues, and design and code stayed in sync.",
+            "stats": [
+              {
+                "value": "0 → 1",
+                "label": "Design universe"
+              },
+              {
+                "value": "Figma ↔ Code",
+                "label": "UI sandbox"
+              },
+              {
+                "value": "UX day",
+                "label": "Dedicated to UX tickets"
+              }
+            ]
           },
+          "heroImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
         },
-        scale: {
-          id: "scale",
-          title: "Global Product Localization",
-          role: "Senior UX Designer",
-          duration: "1 year",
-          tags: ["System Design", "Localization", "Accessibility"],
-          heroImage:
-            "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000",
-          challenge: {
-            title: "The Challenge",
-            content:
-              "Our product was launching in 12 new markets across Asia and the Middle East. The existing UI wasn't built to handle right-to-left (RTL) languages or variable text lengths. Additionally, the color palette and iconography had not been tested for cultural appropriateness in these new regions.",
+        "scale": {
+          "id": "scale",
+          "title": "Redesigning an Agent Sales Tool",
+          "role": "Junior Product Designer · Proprioo",
+          "duration": "1 year",
+          "tags": [
+            "Real estate",
+            "Research",
+            "Tablet & Web"
+          ],
+          "challenge": {
+            "title": "The Challenge",
+            "content": "Proprioo's real-estate agents used an internal tool during client meetings and in their office routine. Gathering a client's information meant completing a form of more than 100 fields, and the tool did not follow the way agents actually worked with sellers."
           },
-          solution: {
-            title: "The Solution",
-            content:
-              "I led the creation of a new, flexible design system capable of automatic RTL flipping. We audited the entire component library for accessibility and localization readiness. I collaborated with local experts to refine our visual language, ensuring it resonated with local users while maintaining our brand identity.",
+          "solution": {
+            "title": "The Solution",
+            "content": "I ran the whole UX process. It started with 4 months of research and interviews with agents and customers, which produced a new user flow that asks for the right information at the right time. A first design draft was then tested with prototypes, both in-house and in real meetings with customers. I added a quick-notes sidebar for meetings and a back-office checklist to track documents and the steps before a property goes on sale."
           },
-          result: {
-            title: "The Result",
-            content:
-              "Successfully launched in all 12 markets on schedule. The platform now supports 2M+ active users globally. The new design system reduced the time required to spin up a new country landing page from 2 weeks to 2 days.",
-            stats: [
-              { value: "12", label: "New Markets" },
-              { value: "2M+", label: "Global Users" },
-              { value: "100%", label: "Accessibility Score" },
-            ],
+          "result": {
+            "title": "The Result",
+            "content": "A redesigned tablet and web tool built on real user research. The project ran for one year, from the first interview to the front-end skeleton in development, and laid the groundwork for a design system for Proprioo's internal tools.",
+            "stats": [
+              {
+                "value": "4 months",
+                "label": "User research"
+              },
+              {
+                "value": "100+",
+                "label": "Fields restructured"
+              },
+              {
+                "value": "Tablet + Web",
+                "label": "Formats"
+              }
+            ]
           },
+          "heroImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"
         },
-        product: {
-          id: "product",
-          title: "Enterprise SaaS Launch",
-          role: "Product Design Lead",
-          duration: "1.5 years",
-          tags: ["Strategy", "Zero to One", "SaaS"],
-          heroImage:
-            "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000",
-          challenge: {
-            title: "The Challenge",
-            content:
-              "The company wanted to enter the enterprise market with a new B2B product. We had a broad vision but no concrete requirements. We needed to validate the market need, define the MVP feature set, and design a complex interface that remained intuitive for non-technical users.",
+        "product": {
+          "id": "product",
+          "title": "BTPBuddy: Zero to One",
+          "role": "UX/UI Designer & Front-end",
+          "duration": "Concept → prototype",
+          "tags": [
+            "Zero to One",
+            "UI kit",
+            "Construction"
+          ],
+          "challenge": {
+            "title": "The Challenge",
+            "content": "Small construction companies drown in paper: quotes, invoices, insurance and legal documents spread across offices and job sites. The goal was a system to archive and track documents that also provides legal support, simple enough for a family-run carpentry business."
           },
-          solution: {
-            title: "The Solution",
-            content:
-              "I facilitated a series of design sprints with stakeholders and potential customers to define the product roadmap. We built rapid prototypes to test value propositions. I established a 'customer advisory board' to get continuous feedback throughout the development cycle.",
+          "solution": {
+            "title": "The Solution",
+            "content": "I designed the product from scratch through to a prototype: a dedicated space per project, smart tags to sort documents, a logbook of every action, and a dashboard to add and find files on the go. To iterate faster I built a UI kit that could grow into a design system, and I started the front-end development."
           },
-          result: {
-            title: "The Result",
-            content:
-              "The product launched within 6 months, beating the market entry target. We onboarded 15 enterprise clients in the first quarter. The product was praised for its ease of use compared to legacy competitors, helping close deals with Fortune 500 companies.",
-            stats: [
-              { value: "6mo", label: "Time-to-Market" },
-              { value: "15", label: "Enterprise Clients" },
-              { value: "$500k", label: "Q1 ARR" },
-            ],
+          "result": {
+            "title": "The Result",
+            "content": "A complete, testable product concept with a landing page, a dashboard and project spaces, a reusable UI kit, and the first front-end code. It shows I can take a product from a blank page to something real.",
+            "stats": [
+              {
+                "value": "0 → 1",
+                "label": "Concept to prototype"
+              },
+              {
+                "value": "UI kit",
+                "label": "Reusable"
+              },
+              {
+                "value": "Front-end",
+                "label": "Started in code"
+              }
+            ]
           },
-        },
+          "heroImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000"
+        }
       },
     },
     works: {
@@ -326,67 +391,97 @@ export const translations = {
     impact: {
       title: "Conçu pour l'impact",
       subtitle:
-        "Des résultats mesurables grâce à un leadership design centré sur l'utilisateur.",
+        "De vrais projets, de vrais chiffres : de la recherche utilisateur au design system et au code.",
       tagsLabel: "Méthodes utilisées",
       tabs: [
         {
-          id: "results",
-          label: "Résultats",
-          title: "Stimuler une croissance vérifiable",
-          description:
-            "Le design ne concerne pas seulement l'esthétique, mais aussi les résultats commerciaux. Grâce à des refontes basées sur les données, j'ai constamment apporté des améliorations mesurables.",
-          stat: { value: "40%", label: "Hausse de Conversion" },
-          stat2: { value: "15%", label: "Hausse Rétention" },
-          tags: ["A/B Testing", "Analyse Heap", "User Maps"],
-          imageCaption:
-            "Découvrez comment nous avons optimisé le parcours d'achat.",
-          image:
-            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000",
-          link: "/case-studies/results",
+          "id": "results",
+          "label": "Résultats",
+          "title": "Un design qui fait bouger les chiffres",
+          "description": "Chez Wezen (Datawords), j'ai piloté la refonte stratégique des emails NPS : plus de réponses, plus de voix client, et une satisfaction en hausse mesurable.",
+          "stat": {
+            "value": "+35%",
+            "label": "Taux de réponse aux emails NPS"
+          },
+          "stat2": {
+            "value": "+4 pts",
+            "label": "Net Promoter Score"
+          },
+          "tags": [
+            "Recherche utilisateur",
+            "Tests A/B",
+            "Refonte d'emails"
+          ],
+          "imageCaption": "Comment la refonte d'un email a fait gagner 4 points de NPS.",
+          "link": "/case-studies/results",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000"
         },
         {
-          id: "leadership",
-          label: "Leadership",
-          title: "Bâtir des équipes performantes",
-          description:
-            "Je crois en l'autonomisation des designers. Promouvoir une culture du feedback, de l'apprentissage continu et de la collaboration interfonctionnelle est au cœur de mon style de gestion.",
-          stat: { value: "5x", label: "Croissance d'Équipe" },
-          stat2: { value: "90%", label: "Satisfaction Équipe" },
-          tags: ["Gestion Carrière", "Mentorat", "Recrutement"],
-          imageCaption: "En savoir plus sur mon approche de la culture design.",
-          image:
-            "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000",
-          link: "/case-studies/leadership",
+          "id": "leadership",
+          "label": "Design System",
+          "title": "Un seul système pour le design et le code",
+          "description": "En tant qu'UX Manager, j'ai construit l'univers design du produit from scratch sur Figma, synchronisé avec une sandbox front-end partagée avec les développeurs.",
+          "stat": {
+            "value": "0 → 1",
+            "label": "Design system créé from scratch"
+          },
+          "stat2": {
+            "value": "Figma ↔ Code",
+            "label": "Synchronisé avec une sandbox front"
+          },
+          "tags": [
+            "Design systems",
+            "Évangélisation UX",
+            "JIRA"
+          ],
+          "imageCaption": "Devenir le garant de l'UX au sein d'une équipe produit.",
+          "link": "/case-studies/leadership",
+          "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
         },
         {
-          id: "scale",
-          label: "Échelle Mondiale",
-          title: "Concevoir pour des millions",
-          description:
-            "Créer des expériences qui résonnent à travers les cultures. Mon travail a été déployé pour des millions d'utilisateurs, nécessitant des systèmes de design robustes et accessibles.",
-          stat: { value: "2M+", label: "Utilisateurs Actifs" },
-          stat2: { value: "12", label: "Langues Supportées" },
-          tags: ["Système de Design", "i18n", "Accessibilité"],
-          imageCaption:
-            "Comment nous avons localisé le produit pour 12 nouveaux marchés.",
-          image:
-            "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000",
-          link: "/case-studies/scale",
+          "id": "scale",
+          "label": "UX de bout en bout",
+          "title": "De l'interview au front-end",
+          "description": "Chez Proprioo, j'ai repensé l'outil de vente interne des agents immobiliers en rendez-vous client, de la recherche terrain jusqu'au squelette front-end.",
+          "stat": {
+            "value": "1 an",
+            "label": "Recherche → design → front-end"
+          },
+          "stat2": {
+            "value": "4 mois",
+            "label": "D'interviews et de recherche"
+          },
+          "tags": [
+            "Interviews",
+            "Tests utilisateurs",
+            "Prototypage"
+          ],
+          "imageCaption": "Repenser un outil de vente de 100+ champs, sur tablette et web.",
+          "link": "/case-studies/scale",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"
         },
         {
-          id: "product",
-          label: "Stratégie Produit",
-          title: "De zéro à un",
-          description:
-            "Guider les produits du concept au lancement. Je collabore étroitement avec les parties prenantes pour aligner la stratégie de design avec les objectifs commerciaux.",
-          stat: { value: "15+", label: "Produits Lancés" },
-          stat2: { value: "-6mo", label: "Time-to-Market" },
-          tags: ["Agile/Scrum", "Roadmapping", "Ateliers"],
-          imageCaption: "L'histoire derrière notre dernier lancement produit.",
-          image:
-            "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000",
-          link: "/case-studies/product",
-        },
+          "id": "product",
+          "label": "De zéro à un",
+          "title": "De la page blanche au prototype",
+          "description": "BTPBuddy : un produit d'archivage et de suivi de documents pour les entreprises du BTP, conçu from scratch jusqu'au UI kit et aux premières lignes de front.",
+          "stat": {
+            "value": "0 → 1",
+            "label": "Du concept au prototype"
+          },
+          "stat2": {
+            "value": "UI kit",
+            "label": "Pensé pour devenir un design system"
+          },
+          "tags": [
+            "Wireframing",
+            "UI kit",
+            "Front-end"
+          ],
+          "imageCaption": "Simplifier la paperasse des artisans du bâtiment.",
+          "link": "/case-studies/product",
+          "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000"
+        }
       ],
       sectionCta: "Explorer tous les projets",
       cta: "Lire l'étude de cas",
@@ -429,122 +524,158 @@ export const translations = {
       durationLabel: "Durée",
       tagsLabel: "Tags",
       items: {
-        results: {
-          id: "results",
-          title: "Croissance commerciale",
-          role: "Lead Product Designer",
-          duration: "8 mois",
-          tags: ["E-commerce", "Optimisation", "Analyse données"],
-          heroImage:
-            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000",
-          challenge: {
-            title: "Le Défi",
-            content:
-              "Le flux de paiement existant avait un taux d'abandon élevé de 65%. Les utilisateurs trouvaient le processus confus et manquaient de confiance. Il fallait identifier les points de friction et repenser le flux pour améliorer la conversion sans refondre tout le backend.",
+        "results": {
+          "id": "results",
+          "title": "Refonte des emails NPS",
+          "role": "UX Manager · Wezen (Datawords)",
+          "duration": "2021 – 2024",
+          "tags": [
+            "Feedback client",
+            "UX email",
+            "Data"
+          ],
+          "challenge": {
+            "title": "Le défi",
+            "content": "Wezen écoutait ses clients via des enquêtes NPS envoyées par email, mais trop peu y répondaient. Avec un faible taux de réponse, le score était peu fiable et la voix du client pesait peu dans les décisions produit."
           },
-          solution: {
-            title: "La Solution",
-            content:
-              "Nous avons mené des tests d'utilisabilité et des analyses de cartes thermiques. J'ai simplifié les formulaires, ajouté un indicateur de progression et des badges de sécurité. Nous avons aussi implémenté une option de paiement invité.",
+          "solution": {
+            "title": "La solution",
+            "content": "En tant qu'UX Manager (recherche, design de A à Z et tests A/B), j'ai piloté la refonte stratégique des emails NPS, traités comme un vrai point de contact produit et non comme un détail. Les résultats ont été suivis et partagés aux parties prenantes lors de keynotes pour garder tout le monde aligné."
           },
-          result: {
-            title: "Le Résultat",
-            content:
-              "Le nouveau flux a entraîné une hausse de 40% du taux de conversion en trois mois. Les tickets de support liés au paiement ont chuté de 25%. Le projet a établi un nouveau modèle de design pour les formulaires.",
-            stats: [
-              { value: "40%", label: "Hausse Conversion" },
-              { value: "-25%", label: "Tickets Support" },
-              { value: "1.2M€", label: "Revenu Annuel Est." },
-            ],
+          "result": {
+            "title": "Le résultat",
+            "content": "Le taux de réponse aux emails NPS a augmenté de 35 % et le Net Promoter Score a gagné 4 points. Avec plus de réponses, l'équipe disposait d'une boucle de feedback plus solide et plus fiable pour prioriser l'UX.",
+            "stats": [
+              {
+                "value": "+35%",
+                "label": "Taux de réponse"
+              },
+              {
+                "value": "+4 pts",
+                "label": "NPS"
+              },
+              {
+                "value": "A/B",
+                "label": "Piloté par les tests"
+              }
+            ]
           },
+          "heroImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000"
         },
-        leadership: {
-          id: "leadership",
-          title: "Culture design à l'échelle",
-          role: "UX Design Manager",
-          duration: "2 ans",
-          tags: ["Évangélisation", "Data UX", "Collaboration"],
-          heroImage:
-            "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000",
-          challenge: {
-            title: "Le défi",
-            content:
-              "Dans une phase de croissance rapide, le design risquait de devenir un simple exécutant. Le défi était d'insuffler une véritable culture utilisateur commune à toutes les équipes (Dev, Marketing, Sales) pour garantir la cohérence du produit.",
+        "leadership": {
+          "id": "leadership",
+          "title": "Design System & évangélisation UX",
+          "role": "UX Manager · Wezen (Datawords)",
+          "duration": "2021 – 2024",
+          "tags": [
+            "Design System",
+            "Figma",
+            "Design Ops"
+          ],
+          "challenge": {
+            "title": "Le défi",
+            "content": "Le produit, une plateforme de gestion de traduction (workflows, mémoires, bases terminologiques, rôles), avait grandi sans langage design commun. Les problèmes UX s'accumulaient, les interfaces vieillissaient et le dialogue avec les utilisateurs avait été délaissé."
           },
-          solution: {
-            title: "La solution",
-            content:
-              "J'ai instauré les 'UX Days' pour former les équipes aux bonnes pratiques et mis en place des Design Reviews en 1to1 avec les développeurs. J'ai également créé des processus spécifiques pour le marketing et automatisé le suivi de la performance via des dashboards PowerBI.",
+          "solution": {
+            "title": "La solution",
+            "content": "J'ai mené un large inventaire de l'application pour recenser chaque problème UX, puis produit tout l'univers design from scratch sur Figma. J'ai lancé et fait vivre un design system, en parallèle d'une sandbox UI front-end construite avec l'équipe de développement. Pour garder l'UX visible, j'ai instauré une journée dédiée aux tickets UX et relancé le dialogue direct avec les utilisateurs."
           },
-          result: {
-            title: "Le résultat",
-            content:
-              "Le design est devenu un pilier central des décisions stratégiques. La donnée UX est désormais partagée en Allhands devant toute l'entreprise, garantissant un alignement total entre les objectifs business et l'expérience utilisateur.",
-            stats: [
-              { value: "100%", label: "Équipes sensibilisées" },
-              { value: "1to1", label: "Design/Dev Review" },
-              { value: "PowerBI", label: "Data-Driven UX" },
-            ],
+          "result": {
+            "title": "Le résultat",
+            "content": "Les interfaces du logiciel ont été modernisées autour d'un design system unique et maintenu, ce qui a amélioré la cohérence produit et la vélocité technique. L'équipe est devenue plus sensible aux problèmes utilisateurs, et le design et le code sont restés alignés.",
+            "stats": [
+              {
+                "value": "0 → 1",
+                "label": "Univers design"
+              },
+              {
+                "value": "Figma ↔ Code",
+                "label": "Sandbox UI"
+              },
+              {
+                "value": "Journée UX",
+                "label": "Dédiée aux tickets UX"
+              }
+            ]
           },
+          "heroImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
         },
-        scale: {
-          id: "scale",
-          title: "Localisation de produit globale",
-          role: "Senior UX Designer",
-          duration: "2.5 ans",
-          tags: ["Système de Design", "Localisation", "Accessibilité"],
-          heroImage:
-            "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000",
-          challenge: {
-            title: "Le défi",
-            content:
-              "Notre lancement dans 12 nouveaux marchés nécessitait de supporter les langues RTL et des longueurs de texte variables. La palette de couleurs et l'iconographie devaient aussi être adaptées culturellement.",
+        "scale": {
+          "id": "scale",
+          "title": "Refonte de l'outil de vente des agents",
+          "role": "Product Designer Junior · Proprioo",
+          "duration": "1 an",
+          "tags": [
+            "Immobilier",
+            "Recherche",
+            "Tablette & Web"
+          ],
+          "challenge": {
+            "title": "Le défi",
+            "content": "Les agents immobiliers de Proprioo utilisaient un outil interne en rendez-vous client et au bureau. Recueillir les informations d'un client impliquait un formulaire de plus de 100 champs, et l'outil ne suivait pas la façon dont les agents travaillent réellement avec les vendeurs."
           },
-          solution: {
-            title: "La solution",
-            content:
-              "J'ai dirigé la création d'un système de design flexible capable de basculer automatiquement en RTL. Nous avons audité la bibliothèque pour l'accessibilité et collaboré avec des experts locaux.",
+          "solution": {
+            "title": "La solution",
+            "content": "J'ai mené tout le processus UX. Il a commencé par 4 mois de recherche et d'interviews avec les agents et les clients, qui ont donné un nouveau parcours demandant la bonne information au bon moment. Une première version a ensuite été testée en prototype, en interne puis en vrais rendez-vous clients. J'ai ajouté une barre latérale de notes rapides et une checklist back-office pour suivre les documents et les étapes avant la mise en vente."
           },
-          result: {
-            title: "Le résultat",
-            content:
-              "Lancement réussi sur 12 marchés. La plateforme supporte 2M+ utilisateurs. Le nouveau système a réduit le temps de création de landing pages de 2 semaines à 2 jours.",
-            stats: [
-              { value: "12", label: "Nouveaux marchés" },
-              { value: "2M+", label: "Utilisateurs" },
-              { value: "100%", label: "Score accessibilité" },
-            ],
+          "result": {
+            "title": "Le résultat",
+            "content": "Un outil tablette et web repensé à partir d'une vraie recherche utilisateur. Le projet a duré un an, de la première interview au squelette front-end en développement, et a posé les bases d'un design system pour les outils internes.",
+            "stats": [
+              {
+                "value": "4 mois",
+                "label": "Recherche utilisateur"
+              },
+              {
+                "value": "100+",
+                "label": "Champs restructurés"
+              },
+              {
+                "value": "Tablette + Web",
+                "label": "Formats"
+              }
+            ]
           },
+          "heroImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"
         },
-        product: {
-          id: "product",
-          title: "Lancement SaaS B2B",
-          role: "Product Design Lead",
-          duration: "1.5 ans",
-          tags: ["Stratégie", "Zéro à un", "SaaS"],
-          heroImage:
-            "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000",
-          challenge: {
-            title: "Le défi",
-            content:
-              "Nous voulions pénétrer le marché B2B avec un nouveau produit SaaS. Nous avions une vision large mais pas de prérequis concrets. Il fallait valider le besoin et définir le MVP.",
+        "product": {
+          "id": "product",
+          "title": "BTPBuddy : de zéro à un",
+          "role": "UX/UI Designer & Front-end",
+          "duration": "Concept → prototype",
+          "tags": [
+            "Zéro à un",
+            "UI kit",
+            "BTP"
+          ],
+          "challenge": {
+            "title": "Le défi",
+            "content": "Les petites entreprises du BTP croulent sous le papier : devis, factures, assurances et documents juridiques éparpillés entre bureau et chantiers. L'objectif : un système d'archivage et de suivi de documents, avec un appui juridique, assez simple pour une menuiserie familiale."
           },
-          solution: {
-            title: "La solution",
-            content:
-              "J'ai animé des design sprints avec les parties prenantes et clients potentiels. Nous avons construit des prototypes rapides pour tester les propositions de valeur.",
+          "solution": {
+            "title": "La solution",
+            "content": "J'ai conçu le produit from scratch jusqu'au prototype : un espace dédié par projet, des tags intelligents pour classer les documents, un carnet de bord de chaque action, et un tableau de bord pour ajouter et retrouver ses fichiers en mobilité. Pour itérer plus vite, j'ai créé un UI kit pensé pour devenir un design system, et démarré le développement front-end."
           },
-          result: {
-            title: "Le résultat",
-            content:
-              "Le produit a été lancé en 6 mois. Nous avons signé 15 clients B2B au premier trimestre. Le produit a été salué pour sa facilité d'utilisation.",
-            stats: [
-              { value: "6 mois", label: "Time-to-market" },
-              { value: "15", label: "Clients B2B" },
-              { value: "500k€", label: "ARR T1" },
-            ],
+          "result": {
+            "title": "Le résultat",
+            "content": "Un concept produit complet et testable, avec une landing page, un tableau de bord et des espaces projet, un UI kit réutilisable et le premier code front-end. La preuve que je sais emmener un produit de la page blanche à quelque chose de concret.",
+            "stats": [
+              {
+                "value": "0 → 1",
+                "label": "Du concept au prototype"
+              },
+              {
+                "value": "UI kit",
+                "label": "Réutilisable"
+              },
+              {
+                "value": "Front-end",
+                "label": "Démarré en code"
+              }
+            ]
           },
-        },
+          "heroImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000"
+        }
       },
     },
     works: {

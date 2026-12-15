@@ -110,16 +110,6 @@ const CaseStudyDetail = () => {
                                 </div>
                             </div>
                         </div>
-
-                         {/* Result Stats Preview (Mobile only, or repeated) */}
-                         <div className="lg:hidden grid grid-cols-3 gap-4">
-                            {caseStudy.result.stats.map((stat, i) => (
-                                <div key={i} className="text-center p-3 bg-accent/5 rounded-xl border border-accent/10">
-                                    <div className="text-xl font-bold text-accent">{stat.value}</div>
-                                    <div className="text-[10px] text-muted">{stat.label}</div>
-                                </div>
-                            ))}
-                         </div>
                     </motion.aside>
 
                     {/* Main Content */}
