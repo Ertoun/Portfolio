@@ -24,10 +24,26 @@ const Hero = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: 0.2 }}
-                    className="text-xl md:text-2xl text-muted max-w-2xl leading-relaxed mb-12"
+                    className="text-xl md:text-2xl text-muted max-w-2xl leading-relaxed mb-8"
                 >
                     {t.hero.description}
                 </motion.p>
+
+                {t.hero.proof && (
+                    <motion.ul
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.6, delay: 0.3 }}
+                        className="flex flex-wrap gap-2 mb-12 max-w-3xl"
+                        aria-label="Highlights"
+                    >
+                        {t.hero.proof.map((item) => (
+                            <li key={item} className="px-3 py-1.5 rounded-full border border-primary/10 bg-secondary/60 text-sm font-medium text-primary">
+                                {item}
+                            </li>
+                        ))}
+                    </motion.ul>
+                )}
 
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}

@@ -4,12 +4,14 @@ import { motion } from 'framer-motion';
 import { ArrowLeft, ArrowRight, Calendar, User } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import ContactCTA from '../components/ContactCTA';
+import { caseStudyMedia } from '../constants/caseStudyMedia';
 
 const CaseStudyDetail = () => {
     const { id } = useParams();
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
 
     const caseStudy = t.caseStudies.items[id];
+    const media = caseStudyMedia[id];
 
     // Handle invalid ID
     if (!caseStudy) {
@@ -48,30 +50,30 @@ const CaseStudyDetail = () => {
 
     return (
         <main className="min-h-screen bg-background text-primary">
-            {/* Hero Image - Full Width */}
-            <div className="w-full h-[50vh] relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20 z-10" />
-                <img 
-                    src={caseStudy.heroImage} 
-                    alt={caseStudy.title} 
-                    className="w-full h-full object-cover bg-slate-800"
-                />
-                <div className="absolute bottom-0 left-0 w-full z-20 pb-10">
-                    <div className="container mx-auto px-4 md:px-8">
-                        <Link to="/case-studies" className="inline-flex items-center gap-2 text-white/80 hover:text-white mb-6 transition-colors">
-                            <ArrowLeft className="w-4 h-4" />
-                            {t.caseStudies.back}
-                        </Link>
-                        <motion.h1 
-                            initial={{ opacity: 0, y: 20 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            className="text-4xl md:text-6xl font-bold text-white mb-4"
-                        >
-                            {caseStudy.title}
-                        </motion.h1>
-                    </div>
-                </div>
-            </div>
+            {/* Header: title + cover screenshot (real work, not stock photos) */}
+            <header className="container mx-auto px-4 md:px-8 pt-12 md:pt-16">
+                <Link to="/case-studies" className="inline-flex items-center gap-2 text-muted hover:text-primary mb-6 transition-colors">
+                    <ArrowLeft className="w-4 h-4" />
+                    {t.caseStudies.back}
+                </Link>
+                <motion.h1
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    className="text-4xl md:text-6xl font-bold tracking-tight max-w-4xl"
+                >
+                    {caseStudy.title}
+                </motion.h1>
+                {media?.cover && (
+                    <motion.img
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: 0.15 }}
+                        src={media.cover}
+                        alt={media.gallery?.[0]?.caption[language] || ''}
+                        className="mt-10 w-full max-h-[60vh] object-cover object-top rounded-3xl border border-secondary bg-white shadow-xl"
+                    />
+                )}
+            </header>
 
             <div className="container mx-auto px-4 md:px-8 py-12">
                 <motion.div 
@@ -135,6 +137,26 @@ const CaseStudyDetail = () => {
                                 {caseStudy.solution.content}
                             </p>
                         </motion.section>
+
+                        {/* Process & visuals */}
+                        {media?.gallery?.length > 0 && (
+                            <motion.section variants={itemVariants}>
+                                <h2 className="text-2xl font-bold mb-6 flex items-center gap-3">
+                                    <span className="w-8 h-[2px] bg-accent inline-block"></span>
+                                    {t.caseStudies.galleryTitle}
+                                </h2>
+                                <div className="grid grid-cols-1 gap-10">
+                                    {media.gallery.map((img) => (
+                                        <figure key={img.src}>
+                                            <a href={img.src} target="_blank" rel="noopener noreferrer" className="block rounded-2xl overflow-hidden border border-secondary bg-white shadow-sm hover:shadow-lg transition-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                                                <img src={img.src} alt={img.caption[language]} loading="lazy" className="w-full h-auto" />
+                                            </a>
+                                            <figcaption className="mt-3 text-sm text-muted">{img.caption[language]}</figcaption>
+                                        </figure>
+                                    ))}
+                                </div>
+                            </motion.section>
+                        )}
 
                         {/* Result */}
                         <motion.section variants={itemVariants}>

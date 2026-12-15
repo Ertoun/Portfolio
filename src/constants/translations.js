@@ -8,13 +8,14 @@ export const translations = {
       downloadResume: "Download Resume",
     },
     hero: {
-      titlePlain1: "Designing experiences that ",
-      titleHighlight1: "inspire",
+      titlePlain1: "Research-led UX, ",
+      titleHighlight1: "designed",
       titlePlain2: " and ",
-      titleHighlight2: "connect",
+      titleHighlight2: "shipped",
       titlePlain3: ".",
       description:
-        "Hello, I'm Ertan, a UX Designer based in Paris. I specialize in crafting intuitive user interfaces and delightful digital products.",
+        "Hi, I'm Ertan, a senior UX/UI designer and former UX Manager. For 5+ years I've turned complex B2B platforms into clear interfaces, from user research to design systems the developers actually use.",
+      proof: ["5+ years in UX", "Ex-UX Manager · Wezen", "+4 NPS · +35% responses", "Design systems", "Figma + front-end", "FR · EN · TR"],
       cta: "Get in touch",
       ctaWork: "See my case studies",
     },
@@ -43,8 +44,7 @@ export const translations = {
             "Email redesign"
           ],
           "imageCaption": "How redesigning a single email lifted NPS by 4 points.",
-          "link": "/case-studies/results",
-          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000"
+          "link": "/case-studies/results"
         },
         {
           "id": "leadership",
@@ -65,8 +65,7 @@ export const translations = {
             "JIRA"
           ],
           "imageCaption": "Becoming the guardian of UX inside a product team.",
-          "link": "/case-studies/leadership",
-          "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
+          "link": "/case-studies/leadership"
         },
         {
           "id": "scale",
@@ -87,8 +86,7 @@ export const translations = {
             "Prototyping"
           ],
           "imageCaption": "Redesigning a 100+ field sales tool for agents on tablet and web.",
-          "link": "/case-studies/scale",
-          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"
+          "link": "/case-studies/scale"
         },
         {
           "id": "product",
@@ -109,8 +107,7 @@ export const translations = {
             "Front-end"
           ],
           "imageCaption": "Designing a calmer way for builders to handle paperwork.",
-          "link": "/case-studies/product",
-          "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000"
+          "link": "/case-studies/product"
         }
       ],
       sectionCta: "Explore all case studies",
@@ -149,6 +146,8 @@ export const translations = {
       },
       nextProject: "Next Case Study",
       back: "Back to Case Studies",
+      galleryTitle: "Process & visuals",
+      approachVisualTitle: "What research looks like",
       notFound: "Case study not found",
       roleLabel: "Role",
       durationLabel: "Duration",
@@ -189,8 +188,7 @@ export const translations = {
                 "label": "Test-driven"
               }
             ]
-          },
-          "heroImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000"
+          }
         },
         "leadership": {
           "id": "leadership",
@@ -208,11 +206,11 @@ export const translations = {
           },
           "solution": {
             "title": "The Solution",
-            "content": "I ran a large inventory of the application to map every UX problem and shortcoming, then produced the whole design universe from scratch in Figma. I started a design system and implemented it continuously, in parallel with a front-end UI sandbox built with the development team. To keep UX visible I set up a day dedicated to UX tickets, and I renewed direct discussions with users."
+            "content": "I ran a large inventory of the application to map every UX problem and shortcoming, then produced the whole design universe from scratch in Figma. I started a design system and implemented it continuously, in parallel with a front-end UI sandbox built with the development team. To keep UX visible I set up “UX Day”, a day dedicated to UX tickets with its own dashboard shared with the team, and I renewed direct discussions with users."
           },
           "result": {
             "title": "The Result",
-            "content": "The software interfaces were modernised on a single, maintained design system, which improved product consistency and technical velocity. The team became more aware of user issues, and design and code stayed in sync.",
+            "content": "The software interfaces were modernised on a single, maintained design system, which improved product consistency and technical velocity. In about 8 months of UX Days, 11 reporters contributed and more than 137 UX tickets were shipped across every module of the platform, guided by 22 design pages in Figma.",
             "stats": [
               {
                 "value": "0 → 1",
@@ -223,12 +221,85 @@ export const translations = {
                 "label": "UI sandbox"
               },
               {
-                "value": "UX day",
-                "label": "Dedicated to UX tickets"
+                "value": "137+",
+                "label": "UX tickets shipped via UX Day"
               }
             ]
+          }
+        },
+        "b2b": {
+          "id": "b2b",
+          "title": "Redesigning a B2B Platform",
+          "role": "UX/UI Consultant · Freelance mission",
+          "duration": "6 months",
+          "tags": [
+            "B2B",
+            "Redesign",
+            "Accessibility (RGAA)"
+          ],
+          "challenge": {
+            "title": "The Challenge",
+            "content": "A high-visibility B2B product for key accounts needed a full overhaul: modernise the product's image, harmonise the visuals, improve conversion and reduce the support tickets caused by UX problems."
           },
-          "heroImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
+          "solution": {
+            "title": "The Solution",
+            "content": "I analysed the friction points in the existing journeys and modelled new, smoother ones. In Figma I designed wireframes and high-fidelity interactive prototypes for desktop and mobile. Brand guidelines and accessibility rules (RGAA) were strictly applied. Deliverables: site maps, wireframes, mock-ups, interactive Figma prototypes and UI specifications."
+          },
+          "result": {
+            "title": "The Result",
+            "content": "Conversion rose by 2 points, UX-related support tickets fell by 25%, and the redesign reached the market in 6 months.",
+            "stats": [
+              {
+                "value": "+2 pts",
+                "label": "Conversion rate"
+              },
+              {
+                "value": "-25%",
+                "label": "UX support tickets"
+              },
+              {
+                "value": "6 months",
+                "label": "Time to market"
+              }
+            ]
+          }
+        },
+        "workshops": {
+          "id": "workshops",
+          "title": "UX Workshops & Stakeholder Alignment",
+          "role": "UX/UI Consultant · Freelance mission",
+          "duration": "Scoping phase",
+          "tags": [
+            "Workshops",
+            "Power BI",
+            "Design/Dev"
+          ],
+          "challenge": {
+            "title": "The Challenge",
+            "content": "During the UX/UI scoping phase, the External Communication department, the business teams and IT each had their own vision of the product. Their needs had to become one realistic product direction."
+          },
+          "solution": {
+            "title": "The Solution",
+            "content": "I prepared and ran scoping workshops to gather the functional needs, then translated them into UX/UI solutions that were ergonomic, balanced and technically realistic. I held weekly technical check-ins and 1-to-1 design/dev reviews with the developers, and presented the latest UX KPIs every month through Power BI dashboards."
+          },
+          "result": {
+            "title": "The Result",
+            "content": "Workshop reports and UX journeys validated by all parties, each backed by KPIs. Design and development stayed aligned through a weekly rhythm instead of last-minute handoffs.",
+            "stats": [
+              {
+                "value": "15+",
+                "label": "Workshops & design demos"
+              },
+              {
+                "value": "1-to-1",
+                "label": "Weekly design/dev reviews"
+              },
+              {
+                "value": "Power BI",
+                "label": "Monthly UX KPIs"
+              }
+            ]
+          }
         },
         "scale": {
           "id": "scale",
@@ -265,8 +336,7 @@ export const translations = {
                 "label": "Formats"
               }
             ]
-          },
-          "heroImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"
+          }
         },
         "product": {
           "id": "product",
@@ -303,8 +373,7 @@ export const translations = {
                 "label": "Started in code"
               }
             ]
-          },
-          "heroImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000"
+          }
         }
       },
     },
@@ -378,13 +447,14 @@ export const translations = {
       downloadResume: "Télécharger CV",
     },
     hero: {
-      titlePlain1: "Concevoir des expériences qui ",
-      titleHighlight1: "inspirent",
+      titlePlain1: "Une UX guidée par la recherche, ",
+      titleHighlight1: "conçue",
       titlePlain2: " et ",
-      titleHighlight2: "connectent",
+      titleHighlight2: "livrée",
       titlePlain3: ".",
       description:
-        "Bonjour, je suis Ertan, UX Designer basé à Paris. Je me spécialise dans la création d'interfaces utilisateur intuitives et de produits numériques agréables.",
+        "Bonjour, je suis Ertan, designer UX/UI senior et ancien UX Manager. Depuis plus de 5 ans, je transforme des plateformes B2B complexes en interfaces claires, de la recherche utilisateur au design system réellement adopté par les développeurs.",
+      proof: ["5+ ans en UX", "Ex-UX Manager · Wezen", "+4 NPS · +35% de réponses", "Design systems", "Figma + front-end", "FR · EN · TR"],
       cta: "Contactez-moi",
       ctaWork: "Voir mes études de cas",
     },
@@ -413,8 +483,7 @@ export const translations = {
             "Refonte d'emails"
           ],
           "imageCaption": "Comment la refonte d'un email a fait gagner 4 points de NPS.",
-          "link": "/case-studies/results",
-          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000"
+          "link": "/case-studies/results"
         },
         {
           "id": "leadership",
@@ -435,8 +504,7 @@ export const translations = {
             "JIRA"
           ],
           "imageCaption": "Devenir le garant de l'UX au sein d'une équipe produit.",
-          "link": "/case-studies/leadership",
-          "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
+          "link": "/case-studies/leadership"
         },
         {
           "id": "scale",
@@ -457,8 +525,7 @@ export const translations = {
             "Prototypage"
           ],
           "imageCaption": "Repenser un outil de vente de 100+ champs, sur tablette et web.",
-          "link": "/case-studies/scale",
-          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"
+          "link": "/case-studies/scale"
         },
         {
           "id": "product",
@@ -479,8 +546,7 @@ export const translations = {
             "Front-end"
           ],
           "imageCaption": "Simplifier la paperasse des artisans du bâtiment.",
-          "link": "/case-studies/product",
-          "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000"
+          "link": "/case-studies/product"
         }
       ],
       sectionCta: "Explorer tous les projets",
@@ -519,6 +585,8 @@ export const translations = {
       },
       nextProject: "Étude suivante",
       back: "Retour aux études de cas",
+      galleryTitle: "Processus & visuels",
+      approachVisualTitle: "À quoi ressemble la recherche",
       notFound: "Étude de cas introuvable",
       roleLabel: "Rôle",
       durationLabel: "Durée",
@@ -559,8 +627,7 @@ export const translations = {
                 "label": "Piloté par les tests"
               }
             ]
-          },
-          "heroImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2000"
+          }
         },
         "leadership": {
           "id": "leadership",
@@ -578,11 +645,11 @@ export const translations = {
           },
           "solution": {
             "title": "La solution",
-            "content": "J'ai mené un large inventaire de l'application pour recenser chaque problème UX, puis produit tout l'univers design from scratch sur Figma. J'ai lancé et fait vivre un design system, en parallèle d'une sandbox UI front-end construite avec l'équipe de développement. Pour garder l'UX visible, j'ai instauré une journée dédiée aux tickets UX et relancé le dialogue direct avec les utilisateurs."
+            "content": "J'ai mené un large inventaire de l'application pour recenser chaque problème UX, puis produit tout l'univers design from scratch sur Figma. J'ai lancé et fait vivre un design system, en parallèle d'une sandbox UI front-end construite avec l'équipe de développement. Pour garder l'UX visible, j'ai instauré l'« UX Day », une journée dédiée aux tickets UX avec son propre dashboard partagé à l'équipe, et relancé le dialogue direct avec les utilisateurs."
           },
           "result": {
             "title": "Le résultat",
-            "content": "Les interfaces du logiciel ont été modernisées autour d'un design system unique et maintenu, ce qui a amélioré la cohérence produit et la vélocité technique. L'équipe est devenue plus sensible aux problèmes utilisateurs, et le design et le code sont restés alignés.",
+            "content": "Les interfaces du logiciel ont été modernisées autour d'un design system unique et maintenu, ce qui a amélioré la cohérence produit et la vélocité technique. En environ 8 mois d'UX Days, 11 contributeurs ont participé et plus de 137 tickets UX ont été livrés sur tous les modules de la plateforme, guidés par 22 pages de design sur Figma.",
             "stats": [
               {
                 "value": "0 → 1",
@@ -593,12 +660,85 @@ export const translations = {
                 "label": "Sandbox UI"
               },
               {
-                "value": "Journée UX",
-                "label": "Dédiée aux tickets UX"
+                "value": "137+",
+                "label": "Tickets UX livrés via l'UX Day"
               }
             ]
+          }
+        },
+        "b2b": {
+          "id": "b2b",
+          "title": "Refonte d'une plateforme B2B",
+          "role": "Consultant UX/UI · Mission freelance",
+          "duration": "6 mois",
+          "tags": [
+            "B2B",
+            "Refonte",
+            "Accessibilité (RGAA)"
+          ],
+          "challenge": {
+            "title": "Le défi",
+            "content": "Un produit B2B grands comptes à forte visibilité devait être restructuré en profondeur : moderniser l'image du produit, harmoniser le visuel, améliorer la conversion et réduire les tickets support liés à l'UX."
           },
-          "heroImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
+          "solution": {
+            "title": "La solution",
+            "content": "J'ai analysé les points de friction des parcours existants et modélisé de nouveaux parcours plus fluides. Sur Figma, j'ai conçu les wireframes et des prototypes interactifs haute fidélité (desktop et mobile), dans le strict respect de la charte graphique et des règles d'accessibilité (RGAA). Livrables : arborescences, wireframes, maquettes, prototypes Figma interactifs et spécifications UI."
+          },
+          "result": {
+            "title": "Le résultat",
+            "content": "Le taux de conversion a gagné 2 points, les tickets support liés à l'UX ont baissé de 25 %, et la refonte est arrivée sur le marché en 6 mois.",
+            "stats": [
+              {
+                "value": "+2 pts",
+                "label": "Taux de conversion"
+              },
+              {
+                "value": "-25%",
+                "label": "Tickets support UX"
+              },
+              {
+                "value": "6 mois",
+                "label": "Time to market"
+              }
+            ]
+          }
+        },
+        "workshops": {
+          "id": "workshops",
+          "title": "Ateliers UX & alignement multi-interlocuteurs",
+          "role": "Consultant UX/UI · Mission freelance",
+          "duration": "Phase de cadrage",
+          "tags": [
+            "Ateliers",
+            "Power BI",
+            "Design/Dev"
+          ],
+          "challenge": {
+            "title": "Le défi",
+            "content": "En phase de cadrage UX/UI, la Direction Communication Externe, les équipes Métiers et la DSI avaient chacune leur vision du produit. Il fallait transformer leurs besoins en une direction produit unique et réaliste."
+          },
+          "solution": {
+            "title": "La solution",
+            "content": "J'ai préparé et animé des ateliers de cadrage et de recueil des besoins fonctionnels, puis traduit ces besoins en solutions UX/UI ergonomiques, équilibrées et réalistes techniquement. J'ai tenu des échanges de cadrage technique hebdomadaires et des design/dev reviews en 1-to-1 avec les développeurs, et présenté chaque mois les derniers KPI UX via Power BI."
+          },
+          "result": {
+            "title": "Le résultat",
+            "content": "Des comptes-rendus d'ateliers et des parcours UX validés par toutes les parties, chacun appuyé par des KPI. Design et développement sont restés alignés grâce à un rythme hebdomadaire, plutôt qu'à des passations de dernière minute.",
+            "stats": [
+              {
+                "value": "15+",
+                "label": "Ateliers & démos design"
+              },
+              {
+                "value": "1-to-1",
+                "label": "Design/dev reviews hebdo"
+              },
+              {
+                "value": "Power BI",
+                "label": "KPI UX mensuels"
+              }
+            ]
+          }
         },
         "scale": {
           "id": "scale",
@@ -635,8 +775,7 @@ export const translations = {
                 "label": "Formats"
               }
             ]
-          },
-          "heroImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000"
+          }
         },
         "product": {
           "id": "product",
@@ -673,8 +812,7 @@ export const translations = {
                 "label": "Démarré en code"
               }
             ]
-          },
-          "heroImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000"
+          }
         }
       },
     },
