@@ -118,6 +118,11 @@ export const translations = {
           "I thrive in agile, cross-functional environments where design has a seat at the table. I value transparency, rapid iteration, and a culture of psychological safety.",
       },
       nextProject: "Next Case Study",
+      back: "Back to Case Studies",
+      notFound: "Case study not found",
+      roleLabel: "Role",
+      durationLabel: "Duration",
+      tagsLabel: "Tags",
       items: {
         results: {
           id: "results",
@@ -416,6 +421,11 @@ export const translations = {
           "Je m'épanouis dans des environnements agiles et interfonctionnels où le design a sa place à la table. Je valorise la transparence, l'itération rapide et une culture de sécurité psychologique.",
       },
       nextProject: "Étude suivante",
+      back: "Retour aux études de cas",
+      notFound: "Étude de cas introuvable",
+      roleLabel: "Rôle",
+      durationLabel: "Durée",
+      tagsLabel: "Tags",
       items: {
         results: {
           id: "results",
