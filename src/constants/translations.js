@@ -52,17 +52,17 @@ export const translations = {
           "title": "One system for design and code",
           "description": "As UX Manager I built the product's design universe from scratch in Figma and kept it in sync with a front-end sandbox shared with the developers.",
           "stat": {
-            "value": "0 → 1",
-            "label": "Design system built from scratch"
+            "value": "+150",
+            "label": "Reusable components, built from scratch"
           },
           "stat2": {
-            "value": "Figma ↔ Code",
-            "label": "Synced with a front-end sandbox"
+            "value": "100%",
+            "label": "WCAG compliance"
           },
           "tags": [
             "Design systems",
-            "UX evangelism",
-            "JIRA"
+            "Accessibility (WCAG)",
+            "UX evangelism"
           ],
           "imageCaption": "Becoming the guardian of UX inside a product team.",
           "link": "/case-studies/leadership"
@@ -206,19 +206,19 @@ export const translations = {
           },
           "solution": {
             "title": "The Solution",
-            "content": "I ran a large inventory of the application to map every UX problem and shortcoming, then produced the whole design universe from scratch in Figma. I started a design system and implemented it continuously, in parallel with a front-end UI sandbox built with the development team. To keep UX visible I set up “UX Day”, a day dedicated to UX tickets with its own dashboard shared with the team, and I renewed direct discussions with users."
+            "content": "I ran a large inventory of the application to map every UX problem and shortcoming, then produced the whole design universe from scratch in Figma. I built a library of more than 150 modular, reusable Figma components, documented in 5 pages of usage rules and UI specifications for the front-end team, and implemented it continuously in parallel with a front-end UI sandbox built with the developers. The library kept evolving with feedback from the business teams and users. To keep UX visible I set up “UX Day”, a day dedicated to UX tickets with its own dashboard shared with the team, and I renewed direct discussions with users."
           },
           "result": {
             "title": "The Result",
-            "content": "The software interfaces were modernised on a single, maintained design system, which improved product consistency and technical velocity. In about 8 months of UX Days, 11 reporters contributed and more than 137 UX tickets were shipped across every module of the platform, guided by 22 design pages in Figma.",
+            "content": "The software interfaces were modernised on a single, maintained design system that fully respects WCAG guidelines, which improved product consistency and technical velocity. In about 8 months of UX Days, 11 reporters contributed and more than 137 UX tickets were shipped across every module of the platform, guided by 22 design pages in Figma.",
             "stats": [
               {
-                "value": "0 → 1",
-                "label": "Design universe"
+                "value": "+150",
+                "label": "Reusable Figma components"
               },
               {
-                "value": "Figma ↔ Code",
-                "label": "UI sandbox"
+                "value": "100%",
+                "label": "WCAG compliance"
               },
               {
                 "value": "137+",
@@ -491,17 +491,17 @@ export const translations = {
           "title": "Un seul système pour le design et le code",
           "description": "En tant qu'UX Manager, j'ai construit l'univers design du produit from scratch sur Figma, synchronisé avec une sandbox front-end partagée avec les développeurs.",
           "stat": {
-            "value": "0 → 1",
-            "label": "Design system créé from scratch"
+            "value": "+150",
+            "label": "Composants réutilisables, créés from scratch"
           },
           "stat2": {
-            "value": "Figma ↔ Code",
-            "label": "Synchronisé avec une sandbox front"
+            "value": "100%",
+            "label": "Conformité WCAG"
           },
           "tags": [
             "Design systems",
-            "Évangélisation UX",
-            "JIRA"
+            "Accessibilité (WCAG)",
+            "Évangélisation UX"
           ],
           "imageCaption": "Devenir le garant de l'UX au sein d'une équipe produit.",
           "link": "/case-studies/leadership"
@@ -645,19 +645,19 @@ export const translations = {
           },
           "solution": {
             "title": "La solution",
-            "content": "J'ai mené un large inventaire de l'application pour recenser chaque problème UX, puis produit tout l'univers design from scratch sur Figma. J'ai lancé et fait vivre un design system, en parallèle d'une sandbox UI front-end construite avec l'équipe de développement. Pour garder l'UX visible, j'ai instauré l'« UX Day », une journée dédiée aux tickets UX avec son propre dashboard partagé à l'équipe, et relancé le dialogue direct avec les utilisateurs."
+            "content": "J'ai mené un large inventaire de l'application pour recenser chaque problème UX, puis produit tout l'univers design from scratch sur Figma. J'ai créé une bibliothèque de plus de 150 composants Figma modulaires et réutilisables, documentée en 5 pages de règles d'usage et de spécifications UI pour l'équipe front-end, et je l'ai déployée en continu en parallèle d'une sandbox UI construite avec les développeurs. La librairie a évolué au fil des retours métiers et utilisateurs. Pour garder l'UX visible, j'ai instauré l'« UX Day », une journée dédiée aux tickets UX avec son propre dashboard partagé à l'équipe, et relancé le dialogue direct avec les utilisateurs."
           },
           "result": {
             "title": "Le résultat",
-            "content": "Les interfaces du logiciel ont été modernisées autour d'un design system unique et maintenu, ce qui a amélioré la cohérence produit et la vélocité technique. En environ 8 mois d'UX Days, 11 contributeurs ont participé et plus de 137 tickets UX ont été livrés sur tous les modules de la plateforme, guidés par 22 pages de design sur Figma.",
+            "content": "Les interfaces du logiciel ont été modernisées autour d'un design system unique, maintenu et 100 % conforme aux recommandations WCAG, ce qui a amélioré la cohérence produit et la vélocité technique. En environ 8 mois d'UX Days, 11 contributeurs ont participé et plus de 137 tickets UX ont été livrés sur tous les modules de la plateforme, guidés par 22 pages de design sur Figma.",
             "stats": [
               {
-                "value": "0 → 1",
-                "label": "Univers design"
+                "value": "+150",
+                "label": "Composants Figma réutilisables"
               },
               {
-                "value": "Figma ↔ Code",
-                "label": "Sandbox UI"
+                "value": "100%",
+                "label": "Conformité WCAG"
               },
               {
                 "value": "137+",
