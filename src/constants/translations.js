@@ -268,7 +268,7 @@ export const translations = {
           "id": "workshops",
           "title": "UX Workshops & Stakeholder Alignment",
           "role": "UX/UI Consultant · Freelance mission",
-          "duration": "Scoping phase",
+          "duration": "3 months, then ongoing",
           "tags": [
             "Workshops",
             "Power BI",
@@ -284,7 +284,7 @@ export const translations = {
           },
           "result": {
             "title": "The Result",
-            "content": "Workshop reports and UX journeys validated by all parties, each backed by KPIs. Design and development stayed aligned through a weekly rhythm instead of last-minute handoffs.",
+            "content": "Workshop reports and UX journeys validated by all parties, each backed by KPIs. After the 3-month scoping phase the rhythm continued: design and development stayed aligned week after week instead of relying on last-minute handoffs.",
             "stats": [
               {
                 "value": "15+",
@@ -707,7 +707,7 @@ export const translations = {
           "id": "workshops",
           "title": "Ateliers UX & alignement multi-interlocuteurs",
           "role": "Consultant UX/UI · Mission freelance",
-          "duration": "Phase de cadrage",
+          "duration": "3 mois, puis en continu",
           "tags": [
             "Ateliers",
             "Power BI",
@@ -723,7 +723,7 @@ export const translations = {
           },
           "result": {
             "title": "Le résultat",
-            "content": "Des comptes-rendus d'ateliers et des parcours UX validés par toutes les parties, chacun appuyé par des KPI. Design et développement sont restés alignés grâce à un rythme hebdomadaire, plutôt qu'à des passations de dernière minute.",
+            "content": "Des comptes-rendus d'ateliers et des parcours UX validés par toutes les parties, chacun appuyé par des KPI. Après les 3 mois de cadrage, le rythme s'est poursuivi en continu : design et développement sont restés alignés semaine après semaine, plutôt que de dépendre de passations de dernière minute.",
             "stats": [
               {
                 "value": "15+",
