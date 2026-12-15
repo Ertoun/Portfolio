@@ -1,20 +1,13 @@
-import React, { useEffect } from 'react';
-import { useParams, useNavigate, Link } from 'react-router-dom';
+import React from 'react';
+import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, Calendar, User, Tag } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calendar, User } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import { HashLink } from 'react-router-hash-link';
 import ContactCTA from '../components/ContactCTA';
 
 const CaseStudyDetail = () => {
     const { id } = useParams();
-    const navigate = useNavigate();
     const { t } = useLanguage();
-
-    // Scroll to top on mount or id change
-    useEffect(() => {
-        window.scrollTo(0, 0);
-    }, [id]);
 
     const caseStudy = t.caseStudies.items[id];
 
@@ -23,8 +16,8 @@ const CaseStudyDetail = () => {
         return (
             <div className="min-h-screen flex items-center justify-center">
                 <div className="text-center">
-                    <h2 className="text-2xl font-bold mb-4">Case Study Not Found</h2>
-                    <Link to="/case-studies" className="text-primary underline">Back to Case Studies</Link>
+                    <h2 className="text-2xl font-bold mb-4">{t.caseStudies.notFound}</h2>
+                    <Link to="/case-studies" className="text-primary underline">{t.caseStudies.back}</Link>
                 </div>
             </div>
         );
@@ -57,17 +50,17 @@ const CaseStudyDetail = () => {
         <main className="min-h-screen bg-background text-primary">
             {/* Hero Image - Full Width */}
             <div className="w-full h-[50vh] relative overflow-hidden">
-                <div className="absolute inset-0 bg-black/40 z-10" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20 z-10" />
                 <img 
                     src={caseStudy.heroImage} 
                     alt={caseStudy.title} 
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover bg-slate-800"
                 />
-                <div className="absolute bottom-0 left-0 w-full z-20 p-8 bg-gradient-to-t from-background to-transparent">
-                    <div className="container mx-auto">
+                <div className="absolute bottom-0 left-0 w-full z-20 pb-10">
+                    <div className="container mx-auto px-4 md:px-8">
                         <Link to="/case-studies" className="inline-flex items-center gap-2 text-white/80 hover:text-white mb-6 transition-colors">
                             <ArrowLeft className="w-4 h-4" />
-                            Back to Case Studies
+                            {t.caseStudies.back}
                         </Link>
                         <motion.h1 
                             initial={{ opacity: 0, y: 20 }}
@@ -92,21 +85,21 @@ const CaseStudyDetail = () => {
                         <div className="p-6 bg-secondary/30 rounded-2xl border border-secondary">
                             <div className="space-y-6">
                                 <div>
-                                    <h3 className="text-sm font-semibold text-muted uppercase tracking-wider mb-2">Role</h3>
+                                    <h3 className="text-sm font-semibold text-muted uppercase tracking-wider mb-2">{t.caseStudies.roleLabel}</h3>
                                     <div className="flex items-center gap-2 font-medium">
                                         <User className="w-4 h-4 text-accent" />
                                         {caseStudy.role}
                                     </div>
                                 </div>
                                 <div>
-                                    <h3 className="text-sm font-semibold text-muted uppercase tracking-wider mb-2">Duration</h3>
+                                    <h3 className="text-sm font-semibold text-muted uppercase tracking-wider mb-2">{t.caseStudies.durationLabel}</h3>
                                     <div className="flex items-center gap-2 font-medium">
                                         <Calendar className="w-4 h-4 text-accent" />
                                         {caseStudy.duration}
                                     </div>
                                 </div>
                                 <div>
-                                    <h3 className="text-sm font-semibold text-muted uppercase tracking-wider mb-2">Tags</h3>
+                                    <h3 className="text-sm font-semibold text-muted uppercase tracking-wider mb-2">{t.caseStudies.tagsLabel}</h3>
                                     <div className="flex flex-wrap gap-2">
                                         {caseStudy.tags.map(tag => (
                                             <span key={tag} className="px-2 py-1 bg-secondary rounded-md text-xs font-medium">
@@ -117,16 +110,6 @@ const CaseStudyDetail = () => {
                                 </div>
                             </div>
                         </div>
-
-                         {/* Result Stats Preview (Mobile only, or repeated) */}
-                         <div className="lg:hidden grid grid-cols-3 gap-4">
-                            {caseStudy.result.stats.map((stat, i) => (
-                                <div key={i} className="text-center p-3 bg-accent/5 rounded-xl border border-accent/10">
-                                    <div className="text-xl font-bold text-accent">{stat.value}</div>
-                                    <div className="text-[10px] text-muted">{stat.label}</div>
-                                </div>
-                            ))}
-                         </div>
                     </motion.aside>
 
                     {/* Main Content */}
