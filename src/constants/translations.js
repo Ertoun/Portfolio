@@ -4,6 +4,7 @@ export const translations = {
       home: "Home",
       caseStudies: "Case Studies",
       works: "Works",
+      about: "About",
       downloadPortfolio: "Download Portfolio",
       downloadResume: "Download Resume",
     },
@@ -436,6 +437,44 @@ export const translations = {
         }
       ],
     },
+    about: {
+      title: "About me",
+      intro: [
+        "I started in code. After an IT & Innovation programme at EPITECH and a Bachelor's in software architecture at ETNA, I realised I cared less about how a feature is built than about whether people can actually use it.",
+        "So I moved into UX with a Master's in UX Design & Web Marketing at HETIC. I learned the job at Proprioo, redesigning internal tools for real-estate agents, then led UX at Wezen (Datawords) for three years: research, design system, A/B tests and stakeholder alignment.",
+        "Today I work as a senior UX/UI consultant. My technical background is still my edge: I speak the developers' language, write specs they can build from, and ship my own projects end to end.",
+      ],
+      experienceTitle: "Experience",
+      experience: [
+        { period: "2026", role: "UX/CX Manager", org: "FDA Café", desc: "Running the business and the customer experience: field observation of friction points, ergonomic and operational adjustments." },
+        { period: "2021 – 2024", role: "UX Manager", org: "Wezen (Datawords)", desc: "Owned UX end to end: interviews, research, design, A/B tests. Built the unified design system. +4 NPS and +35% survey responses." },
+        { period: "2019 – today", role: "UX/UI & CRM Consultant", org: "Freelance", desc: "Usability and conversion audits, B2B platform redesigns, design systems, workshops. CRM optimisation with Salesforce and Brevo." },
+        { period: "2017 – 2019", role: "Junior Product Designer", org: "Proprioo (Casavo)", desc: "Redesign of internal sales tools and a first design system. Marketing design." },
+        { period: "2017 – today", role: "Manager", org: "Cordonnerie Ertan (retail)", desc: "Running a small business: finance, administration and day-to-day operations." },
+      ],
+      educationTitle: "Education",
+      education: [
+        { period: "2017 – 2019", degree: "Master's in UX Design & Web Marketing", school: "HETIC, Montreuil" },
+        { period: "2016 – 2017", degree: "Bachelor's in Software Architecture & App Development", school: "ETNA, Ivry-sur-Seine" },
+        { period: "2013 – 2015", degree: "IT & Innovation Expert programme", school: "EPITECH, Paris" },
+      ],
+      skillsTitle: "Skills & tools",
+      skills: [
+        { label: "UX", items: ["User research", "Interviews", "Usability testing", "A/B testing", "User flows & journeys", "Workshops"] },
+        { label: "UI & design systems", items: ["Figma (auto-layout, tokens, variables)", "Prototyping", "Framer", "Accessibility (RGAA / WCAG)", "Responsive design"] },
+        { label: "Data & product", items: ["Power BI", "Google Analytics", "Hotjar", "AB Tasty", "JIRA", "Confluence", "Notion", "Salesforce", "Brevo"] },
+        { label: "Front-end", items: ["HTML / CSS / JS", "React", "Angular", "TypeScript", "Git"] },
+      ],
+      languagesTitle: "Languages",
+      languages: [
+        { name: "French", level: "Native" },
+        { name: "Turkish", level: "Native" },
+        { name: "English", level: "C1" },
+        { name: "German", level: "B1" },
+        { name: "Chinese", level: "A1" },
+        { name: "Greek", level: "A1" },
+      ],
+    },
     contact: {
       title: "Ready to make an impact?",
       description:
@@ -454,6 +493,7 @@ export const translations = {
       home: "Accueil",
       caseStudies: "Études de cas",
       works: "Projets",
+      about: "À propos",
       downloadPortfolio: "Télécharger Portfolio",
       downloadResume: "Télécharger CV",
     },
@@ -884,6 +924,44 @@ export const translations = {
           description:
             "Site vitrine pour une entreprise générale du bâtiment basée à Paris. Met en avant les services, les témoignages clients et les coordonnées avec un formulaire de contact. Conçu et développé en solo, avec un focus sur la simplicité et l'instauration de confiance — compatible Netlify dès le départ.",
         }
+      ],
+    },
+    about: {
+      title: "À propos",
+      intro: [
+        "J'ai commencé par le code. Après un cursus IT & Innovation à EPITECH puis un Bachelor en architecture logicielle à ETNA, j'ai compris que ce qui m'intéressait le plus, ce n'était pas comment une fonctionnalité est construite, mais si les gens arrivent vraiment à s'en servir.",
+        "Je me suis donc tourné vers l'UX avec un Master UX Design & Web Marketing à HETIC. J'ai appris le métier chez Proprioo en repensant les outils internes des agents immobiliers, puis j'ai piloté l'UX de Wezen (Datawords) pendant trois ans : recherche, design system, tests A/B et alignement des parties prenantes.",
+        "Aujourd'hui, je suis consultant UX/UI senior. Mon parcours technique reste ma force : je parle le langage des développeurs, je rédige des specs qu'ils peuvent intégrer, et je mène mes propres projets de bout en bout.",
+      ],
+      experienceTitle: "Expérience",
+      experience: [
+        { period: "2026", role: "UX/CX Manager", org: "FDA Café", desc: "Pilotage de l'activité et de l'expérience client : observation terrain des points de friction, ajustements ergonomiques et opérationnels." },
+        { period: "2021 – 2024", role: "UX Manager", org: "Wezen (Datawords)", desc: "Pilotage de l'UX de A à Z : interviews, recherche, design, tests A/B. Création du design system unifié. NPS +4 points et +35 % de réponses aux enquêtes." },
+        { period: "2019 – aujourd'hui", role: "Consultant UX/UI & CRM", org: "Freelance", desc: "Audits d'utilisabilité et de conversion, refontes de plateformes B2B, design systems, ateliers. Optimisation CRM avec Salesforce et Brevo." },
+        { period: "2017 – 2019", role: "Product Designer Junior", org: "Proprioo (Casavo)", desc: "Refonte des outils de vente internes et premier design system. Design marketing." },
+        { period: "2017 – aujourd'hui", role: "Gérant", org: "Cordonnerie Ertan (commerce)", desc: "Gestion d'une petite entreprise : finances, administratif et opérations au quotidien." },
+      ],
+      educationTitle: "Formation",
+      education: [
+        { period: "2017 – 2019", degree: "Master 2 UX Design & Web Marketing", school: "HETIC, Montreuil" },
+        { period: "2016 – 2017", degree: "Bachelor Architecte Logiciel & Développeur App", school: "ETNA, Ivry-sur-Seine" },
+        { period: "2013 – 2015", degree: "Expert IT & Innovation", school: "EPITECH, Paris" },
+      ],
+      skillsTitle: "Compétences & outils",
+      skills: [
+        { label: "UX", items: ["Recherche utilisateur", "Interviews", "Tests utilisateurs", "Tests A/B", "Parcours & user flows", "Ateliers"] },
+        { label: "UI & design systems", items: ["Figma (auto-layout, tokens, variables)", "Prototypage", "Framer", "Accessibilité (RGAA / WCAG)", "Responsive design"] },
+        { label: "Data & produit", items: ["Power BI", "Google Analytics", "Hotjar", "AB Tasty", "JIRA", "Confluence", "Notion", "Salesforce", "Brevo"] },
+        { label: "Front-end", items: ["HTML / CSS / JS", "React", "Angular", "TypeScript", "Git"] },
+      ],
+      languagesTitle: "Langues",
+      languages: [
+        { name: "Français", level: "Natif" },
+        { name: "Turc", level: "Natif" },
+        { name: "Anglais", level: "C1" },
+        { name: "Allemand", level: "B1" },
+        { name: "Chinois", level: "A1" },
+        { name: "Grec", level: "A1" },
       ],
     },
     contact: {

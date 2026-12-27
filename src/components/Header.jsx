@@ -2,6 +2,7 @@ import React from 'react';
 import { Menu, X, Download, FileText, Globe } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link, useLocation } from 'react-router-dom';
+import { HashLink } from 'react-router-hash-link';
 import { useLanguage } from '../context/LanguageContext';
 import ThemeToggle from './ThemeToggle';
 import portfolioPdf from '../assets/portfolio.pdf';
@@ -25,7 +26,14 @@ const Header = () => {
         { name: t.header.home, path: '/' },
         { name: t.header.caseStudies, path: '/case-studies' },
         { name: t.header.works, path: '/works' },
+        { name: t.header.about, path: '/', hash: 'about' },
     ];
+
+    // "About" is a section of the home page: active when we are on it
+    const isActive = (link) =>
+        link.hash
+            ? location.pathname === '/' && location.hash === `#${link.hash}`
+            : location.pathname === link.path && !(link.path === '/' && location.hash === '#about');
 
     return (
         <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-secondary">
@@ -36,18 +44,21 @@ const Header = () => {
                 </Link>
 
                 {/* Desktop Nav */}
-                <nav className="hidden lg:flex items-center gap-6" aria-label="Main">
-                    {links.map((link) => (
-                        <Link
-                            key={link.path}
-                            to={link.path}
-                            aria-current={location.pathname === link.path ? 'page' : undefined}
-                            className={`text-sm font-medium transition-colors ${location.pathname === link.path ? 'text-accent' : 'text-muted hover:text-primary'
-                                }`}
-                        >
-                            {link.name}
-                        </Link>
-                    ))}
+                <nav className="hidden xl:flex items-center gap-6 whitespace-nowrap" aria-label="Main">
+                    {links.map((link) => {
+                        const LinkTag = link.hash ? HashLink : Link;
+                        return (
+                            <LinkTag
+                                key={link.name}
+                                to={link.hash ? `/#${link.hash}` : link.path}
+                                smooth={link.hash ? true : undefined}
+                                aria-current={isActive(link) ? 'page' : undefined}
+                                className={`text-sm font-medium transition-colors ${isActive(link) ? 'text-accent' : 'text-muted hover:text-primary'}`}
+                            >
+                                {link.name}
+                            </LinkTag>
+                        );
+                    })}
 
                     <ThemeToggle />
 
@@ -81,7 +92,7 @@ const Header = () => {
                 </nav>
 
                 {/* Mobile Toggle */}
-                <div className="flex items-center gap-2 lg:hidden">
+                <div className="flex items-center gap-2 xl:hidden">
                     <ThemeToggle />
                     <button
                         onClick={toggleLanguage}
@@ -112,20 +123,25 @@ const Header = () => {
                         exit={{ opacity: 0, height: 0 }}
                         id="mobile-nav"
                         aria-label="Mobile"
-                        className="lg:hidden bg-background border-b border-secondary overflow-hidden"
+                        className="xl:hidden bg-background border-b border-secondary overflow-hidden"
                     >
                         <div className="flex flex-col p-4 gap-4">
-                            {links.map((link) => (
-                                <Link
-                                    key={link.path}
-                                    to={link.path}
-                                    aria-current={location.pathname === link.path ? 'page' : undefined}
-                                    className={`text-lg font-medium ${location.pathname === link.path ? 'text-accent' : 'text-muted'
-                                        }`}
-                                >
-                                    {link.name}
-                                </Link>
-                            ))}
+                            {links.map((link) => {
+                                const LinkTag = link.hash ? HashLink : Link;
+                                return (
+                                    <LinkTag
+                                        key={link.name}
+                                        to={link.hash ? `/#${link.hash}` : link.path}
+                                        // wait for the menu to collapse, otherwise the page shifts mid-scroll
+                                        scroll={link.hash ? (el) => setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 350) : undefined}
+                                        onClick={() => setIsOpen(false)}
+                                        aria-current={isActive(link) ? 'page' : undefined}
+                                        className={`text-lg font-medium ${isActive(link) ? 'text-accent' : 'text-muted'}`}
+                                    >
+                                        {link.name}
+                                    </LinkTag>
+                                );
+                            })}
                             <a
                                 href={resumePdf}
                                 download={resumeFileName}
